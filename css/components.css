@@ -1470,6 +1470,118 @@
 }
 
 /* ============================================================
+   FUNDO DE SHOW (TELÃO)
+   ============================================================ */
+
+.stage { width: min(var(--layout-stage-w), calc(100% - var(--sp-6))); }
+
+.stage__preview,
+.stage__download { overflow-y: auto; }
+
+.stage__video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--brand-ground);
+}
+
+.stage__pickers {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3) var(--sp-5);
+  padding: var(--sp-4) var(--sp-5);
+}
+
+.stage__group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.stage__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3);
+  border: var(--border-width) solid var(--border-default);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: var(--fs-3xs);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+  color: var(--text-muted);
+  transition: color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease),
+    background var(--dur-fast) var(--ease);
+}
+
+.stage__chip:hover {
+  color: var(--text-secondary);
+  border-color: var(--border-strong);
+}
+
+.stage__chip[aria-pressed='true'] {
+  color: var(--accent-text);
+  border-color: var(--accent-border);
+  background: var(--accent-surface);
+}
+
+.stage__dot {
+  width: var(--sp-3);
+  height: var(--sp-3);
+  border-radius: var(--radius-full);
+}
+
+.stage__dot--red { background: var(--brand-red); }
+.stage__dot--blue { background: var(--brand-blue); }
+
+.stage__get { margin-left: auto; }
+
+.stage__download { padding: var(--sp-5); }
+
+.stage__note {
+  margin: 0 0 var(--sp-5);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-relaxed);
+  color: var(--text-secondary);
+}
+
+.stage__files {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: var(--sp-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stage__file-group {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.stage__file-head {
+  margin: 0 0 var(--sp-1);
+  font-size: var(--fs-3xs);
+  letter-spacing: var(--ls-widest);
+  text-transform: uppercase;
+  color: var(--accent-text);
+}
+
+.stage__file { width: 100%; }
+
+.stage__size {
+  margin-left: auto;
+  opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+  .stage__get { margin-left: 0; }
+}
+
+/* ============================================================
    RODAPÉ
    ============================================================ */
 
@@ -1957,8 +2069,8 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   grid-template-areas:
-    'photo photo photo oil'
     'photo photo photo intro'
+    'oil oil oil oil'
     'session session session session'
     'tuning tuning tuning tuning';
   gap: var(--sp-3);
@@ -2017,7 +2129,7 @@
   color: var(--brand-ground);
 }
 
-.bento__oil svg { width: 100%; height: 100%; position: absolute; }
+.bento__oil > svg { width: 100%; height: 100%; position: absolute; }
 .oil__ink { fill: currentColor; }
 
 .bento__oil::after {
@@ -2029,9 +2141,54 @@
   pointer-events: none;
 }
 
+/* Faixa do telão: o óleo do site com a barra de prévias e downloads. */
+.oil__bar {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-4);
+}
+
+.oil__label {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--fs-3xs);
+  letter-spacing: var(--ls-widest);
+  text-transform: uppercase;
+}
+
+.oil__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.oil__btn,
+.oil__btn:hover {
+  border-color: var(--brand-ground);
+}
+
+.oil__btn {
+  background: var(--brand-ground);
+  color: var(--brand-ink);
+}
+
+.oil__btn:hover {
+  background: var(--brand-ink);
+  color: var(--brand-ground);
+}
+
 .bento__intro {
   grid-area: intro;
   position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
   background: var(--surface-raised);
   padding: var(--sp-4);
 }
@@ -2055,13 +2212,13 @@
 @media (max-width: 960px) {
   .bento {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: 'photo photo' 'intro oil' 'session session' 'tuning tuning';
+    grid-template-areas: 'photo photo' 'intro intro' 'oil oil' 'session session' 'tuning tuning';
   }
 }
 
 @media (max-width: 600px) {
   .bento__intro .masthead__tagline { font-size: var(--fs-lg); }
-  .bento__oil { min-height: var(--sp-16); }
+  .bento__oil { min-height: var(--bento-oil-height-sm); }
   .bento__photo .hero__logo { width: 70%; }
 }
 

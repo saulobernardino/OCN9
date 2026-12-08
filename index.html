@@ -102,8 +102,8 @@
         </svg>
       </div>
     </header>
-    <div class="bento__oil" aria-hidden="true" data-oil>
-      <svg viewBox="0 0 260 180" preserveAspectRatio="xMidYMid meet" focusable="false">
+    <div class="bento__oil" data-oil>
+      <svg viewBox="0 0 260 180" preserveAspectRatio="xMidYMid meet" focusable="false" aria-hidden="true">
         <defs>
           <filter id="ocn9-oil" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
             <feGaussianBlur stdDeviation="10"/>
@@ -121,6 +121,19 @@
           <circle class="oil__pointer" cx="153" cy="122" r="20" data-oil-pointer/>
         </g>
       </svg>
+      <div class="oil__bar">
+        <p class="oil__label" data-i18n="stageLabel">Stage backdrop · LED wall · 30 s loop</p>
+        <div class="oil__actions">
+          <button class="btn oil__btn" type="button" data-stage-open="preview" aria-haspopup="dialog" aria-controls="stageDialog">
+            <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-play"/></svg>
+            <span data-i18n="stagePreview">Previews</span>
+          </button>
+          <button class="btn oil__btn" type="button" data-stage-open="download" aria-haspopup="dialog" aria-controls="stageDialog">
+            <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
+            <span data-i18n="stageDownload">Download backdrops</span>
+          </button>
+        </div>
+      </div>
     </div>
     <div class="bento__intro">
       <p class="masthead__tagline masthead__tagline--solo" data-i18n="tagline"><span class="is-accent">Indie</span> nerve, <span class="is-accent">Britpop</span> swagger, <span class="is-accent">Stoner</span> rust.<br>Born in <span class="is-highlight">Brazil</span>, 2026.</p>
@@ -937,10 +950,45 @@ o que viver?</div>
   <ul class="mix__tracks" data-mix-tracks></ul>
 </dialog>
 
+<dialog class="modal mix stage" id="stageDialog" aria-labelledby="stageTitle">
+  <div class="modal__head mix__head">
+    <div>
+      <p class="player__eyebrow" data-i18n="stageEyebrow">Stage backdrop</p>
+      <h2 class="modal__title mix__title" id="stageTitle" data-stage-title></h2>
+    </div>
+    <form method="dialog">
+      <button class="modal__close mix__close" type="submit" data-i18n-aria="stageClose" aria-label="Close" autofocus>&times;</button>
+    </form>
+  </div>
+  <div class="stage__preview" data-stage-pane="preview">
+    <video class="stage__video" data-stage-video muted loop playsinline preload="none"></video>
+    <div class="stage__pickers">
+      <div class="stage__group" role="group" data-i18n-aria="stageBg" aria-label="Background">
+        <button class="stage__chip" type="button" data-stage-bg="vermelho" aria-pressed="true"><span class="stage__dot stage__dot--red"></span><span data-i18n="stageRed">Red</span></button>
+        <button class="stage__chip" type="button" data-stage-bg="petroleo" aria-pressed="false"><span class="stage__dot stage__dot--blue"></span><span data-i18n="stageBlue">Petrol</span></button>
+      </div>
+      <div class="stage__group" role="group" data-i18n-aria="stageMark" aria-label="Mark">
+        <button class="stage__chip" type="button" data-stage-mark="" aria-pressed="true" data-i18n="stageOil">Oil only</button>
+        <button class="stage__chip" type="button" data-stage-mark="logo" aria-pressed="false" data-i18n="stageLogo">With logo</button>
+        <button class="stage__chip" type="button" data-stage-mark="simbolo" aria-pressed="false" data-i18n="stageSymbol">With symbol</button>
+      </div>
+      <a class="btn btn--accent stage__get" data-stage-get download>
+        <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
+        <span data-i18n="stageGet">Download this one</span>
+      </a>
+    </div>
+  </div>
+  <div class="stage__download" data-stage-pane="download">
+    <p class="stage__note" data-i18n="stageNote">1920×1080, H.264 MP4, 30 fps, 30 s seamless loop. With the logo or symbol, the mark fades in at 0:08, holds, flickers at 0:18 and goes out.</p>
+    <ul class="stage__files" data-stage-files></ul>
+  </div>
+</dialog>
+
 <script src="js/i18n.js"></script>
 <script src="js/mix-tracks.js"></script>
 <script src="js/mixer.js"></script>
 <script src="js/app.js"></script>
 <script src="js/bento.js"></script>
+<script src="js/stage.js"></script>
 </body>
 </html>

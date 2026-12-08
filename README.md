@@ -19,6 +19,7 @@ OCN9/
 │  ├─ i18n.js            dicionário PT/EN, único lugar com texto de interface
 │  ├─ app.js             tema, idioma, moodboard, modal, player
 │  ├─ bento.js           noise da foto e animação do óleo
+│  ├─ stage.js           pop-up do fundo de show: prévias e downloads
 │  ├─ mixer.js           transporte e controles das trilhas
 │  └─ mix-tracks.js      arquivos e nomes dos canais por faixa
 ├─ assets/
@@ -28,7 +29,8 @@ OCN9/
 │  ├─ help/              imagens dos modais de contexto
 │  ├─ images/            renders de merch (seção Merch de identidade visual)
 │  ├─ logo/              logotipo e símbolo, em SVG
-│  └─ moodboard/         mood01…mood10.jpg
+│  ├─ moodboard/         mood01…mood10.jpg
+│  └─ stage/             fundos de show para telão (1080p) e prévias leves em previa/
 └─ backups/              versões anteriores do site
 ```
 

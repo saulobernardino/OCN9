@@ -110,7 +110,8 @@
   --editorial-mark-height: 8rem;
   --film-grain: url('../assets/textures/film-grain.png');
   --bento-photo-height: clamp(15rem, 43vw, 31rem);
-  --bento-oil-height: 10rem;
+  --bento-oil-height: clamp(18rem, 34vw, 28rem);
+  --bento-oil-height-sm: 20rem;
   --bento-logo-width: clamp(15rem, 34vw, 28rem);
 
   /* Escala tipográfica — passo ~1.2, base 13px (UI densa de documentação) */
@@ -180,6 +181,7 @@
   /* Layout */
   --layout-max-w: 1200px;
   --layout-mix-w: 720px;
+  --layout-stage-w: 960px;
   --layout-px: 40px;      /* sobrescrito nos breakpoints em layout.css */
 
   /* Altura da barra do player. Serve para reservar o espaço no fim
