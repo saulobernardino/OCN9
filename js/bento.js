@@ -5,7 +5,8 @@
   if (!panel) return;
 
   const motion = window.matchMedia('(prefers-reduced-motion: no-preference)');
-  const oil = panel.querySelector('[data-oil]');
+  const oil = document.querySelector('[data-oil]');
+  if (!oil) return;
   const svg = oil.querySelector('svg');
   const follower = oil.querySelector('[data-oil-pointer]');
   const drops = Array.from(oil.querySelectorAll('[data-oil-drop]'), (drop, i) => ({

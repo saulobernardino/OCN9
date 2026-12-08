@@ -2070,7 +2070,6 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
   grid-template-areas:
     'photo photo photo intro'
-    'oil oil oil oil'
     'session session session session'
     'tuning tuning tuning tuning';
   gap: var(--sp-3);
@@ -2120,8 +2119,8 @@
 }
 
 .bento__oil {
-  grid-area: oil;
   position: relative;
+  border-radius: var(--radius-lg);
   display: grid;
   min-height: var(--bento-oil-height);
   overflow: hidden;
@@ -2212,7 +2211,7 @@
 @media (max-width: 960px) {
   .bento {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: 'photo photo' 'intro intro' 'oil oil' 'session session' 'tuning tuning';
+    grid-template-areas: 'photo photo' 'intro intro' 'session session' 'tuning tuning';
   }
 }
 

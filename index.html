@@ -102,39 +102,6 @@
         </svg>
       </div>
     </header>
-    <div class="bento__oil" data-oil>
-      <svg viewBox="0 0 260 180" preserveAspectRatio="xMidYMid meet" focusable="false" aria-hidden="true">
-        <defs>
-          <filter id="ocn9-oil" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
-            <feGaussianBlur stdDeviation="10"/>
-            <feColorMatrix mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 24 -11"/>
-          </filter>
-        </defs>
-        <g class="oil__ink" filter="url(#ocn9-oil)">
-          <circle cx="128" cy="91" r="32" data-oil-drop/>
-          <circle cx="91" cy="117" r="26" data-oil-drop/>
-          <circle cx="162" cy="61" r="23" data-oil-drop/>
-          <circle data-oil-drop cx="61" cy="77" r="18"/>
-          <circle data-oil-drop cx="190" cy="112" r="18"/>
-          <circle cx="48" cy="136" r="13" data-oil-drop/>
-          <circle cx="211" cy="53" r="12" data-oil-drop/>
-          <circle class="oil__pointer" cx="153" cy="122" r="20" data-oil-pointer/>
-        </g>
-      </svg>
-      <div class="oil__bar">
-        <p class="oil__label" data-i18n="stageLabel">Stage backdrop · LED wall · 30 s loop</p>
-        <div class="oil__actions">
-          <button class="btn oil__btn" type="button" data-stage-open="preview" aria-haspopup="dialog" aria-controls="stageDialog">
-            <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-play"/></svg>
-            <span data-i18n="stagePreview">Previews</span>
-          </button>
-          <button class="btn oil__btn" type="button" data-stage-open="download" aria-haspopup="dialog" aria-controls="stageDialog">
-            <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
-            <span data-i18n="stageDownload">Download backdrops</span>
-          </button>
-        </div>
-      </div>
-    </div>
     <div class="bento__intro">
       <p class="masthead__tagline masthead__tagline--solo" data-i18n="tagline"><span class="is-accent">Indie</span> nerve, <span class="is-accent">Britpop</span> swagger, <span class="is-accent">Stoner</span> rust.<br>Born in <span class="is-highlight">Brazil</span>, 2026.</p>
       <p class="masthead__stats" data-i18n="heroLine"><strong>3</strong> EPs of <strong>4</strong> tracks (releasing in 2027) &nbsp;•&nbsp; Original tracks: <strong>12</strong></p>
@@ -761,6 +728,39 @@ o que viver?</div>
           <div><dt class="wordmark"><span class="wordmark__no9">No. 9</span></dt><dd>Quilon Bold · −4%</dd></div>
         </dl>
       </article>
+      <div class="bento__oil editorial__wide" data-oil>
+        <svg viewBox="0 0 260 180" preserveAspectRatio="xMidYMid meet" focusable="false" aria-hidden="true">
+          <defs>
+            <filter id="ocn9-oil" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+              <feGaussianBlur stdDeviation="10"/>
+              <feColorMatrix mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 24 -11"/>
+            </filter>
+          </defs>
+          <g class="oil__ink" filter="url(#ocn9-oil)">
+            <circle cx="128" cy="91" r="32" data-oil-drop/>
+            <circle cx="91" cy="117" r="26" data-oil-drop/>
+            <circle cx="162" cy="61" r="23" data-oil-drop/>
+            <circle data-oil-drop cx="61" cy="77" r="18"/>
+            <circle data-oil-drop cx="190" cy="112" r="18"/>
+            <circle cx="48" cy="136" r="13" data-oil-drop/>
+            <circle cx="211" cy="53" r="12" data-oil-drop/>
+            <circle class="oil__pointer" cx="153" cy="122" r="20" data-oil-pointer/>
+          </g>
+        </svg>
+        <div class="oil__bar">
+          <p class="oil__label" data-i18n="stageLabel">Stage backdrop · LED wall · 30 s loop</p>
+          <div class="oil__actions">
+            <button class="btn oil__btn" type="button" data-stage-open="preview" aria-haspopup="dialog" aria-controls="stageDialog">
+              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-play"/></svg>
+              <span data-i18n="stagePreview">Previews</span>
+            </button>
+            <button class="btn oil__btn" type="button" data-stage-open="download" aria-haspopup="dialog" aria-controls="stageDialog">
+              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
+              <span data-i18n="stageDownload">Download backdrops</span>
+            </button>
+          </div>
+        </div>
+      </div>
       <article class="editorial__card editorial__wide editorial__gallery">
         <h3 data-i18n="slMood">Visual moodboard</h3>
         <div class="moodboard" id="moodboard"></div>
