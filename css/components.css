@@ -118,7 +118,7 @@
   gap: var(--sp-3);
 }
 
-.session-header #playAll { min-height: var(--sp-10); }
+.session-header [data-play-all] { min-height: var(--sp-10); }
 
 /* Nota única antes das faixas. A barra à esquerda é a mesma marca
    do card em execução: algo que vale para todas as músicas. */
@@ -2040,7 +2040,7 @@
 
 /* Pressão de botão e resposta do ícone sem reposicionar a área de toque. */
 .track__actions .btn,
-.session-header #playAll,
+.session-header [data-play-all],
 .player__btn--main,
 .mix__play {
   box-shadow: var(--shadow-press) var(--surface-sunken);
@@ -2056,7 +2056,7 @@
   }
 
   .track__actions .btn:active,
-  .session-header #playAll:active,
+  .session-header [data-play-all]:active,
   .player__btn--main:active,
   .mix__play:active {
     box-shadow: none;
@@ -2070,6 +2070,7 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
   grid-template-areas:
     'photo photo photo intro'
+    'ensaios ensaios ensaios ensaios'
     'session session session session'
     'tuning tuning tuning tuning';
   gap: var(--sp-3);
@@ -2205,13 +2206,21 @@
   letter-spacing: var(--ls-normal);
 }
 
+/* Ensaios: mesma cabeça e mesmos cards da pré-produção, antes dela. */
+.bento__ensaios {
+  grid-area: ensaios;
+  padding-bottom: var(--sp-6);
+}
+
+.bento__ensaios .session-header { border-radius: var(--radius-lg); }
+
 .bento__session { grid-area: session; }
 .bento__tuning { grid-area: tuning; position: relative; }
 
 @media (max-width: 960px) {
   .bento {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: 'photo photo' 'intro intro' 'session session' 'tuning tuning';
+    grid-template-areas: 'photo photo' 'intro intro' 'ensaios ensaios' 'session session' 'tuning tuning';
   }
 }
 

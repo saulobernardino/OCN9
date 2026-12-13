@@ -106,14 +106,74 @@
       <p class="masthead__tagline masthead__tagline--solo" data-i18n="tagline"><span class="is-accent">Indie</span> nerve, <span class="is-accent">Britpop</span> swagger, <span class="is-accent">Stoner</span> rust.<br>Born in <span class="is-highlight">Brazil</span>, 2026.</p>
       <p class="masthead__stats" data-i18n="heroLine"><strong>3</strong> EPs of <strong>4</strong> tracks (releasing in 2027) &nbsp;•&nbsp; Original tracks: <strong>12</strong></p>
     </div>
+    <!-- ENSAIOS
+         Gravações de ensaio no estúdio. Faixa nova: solte o MP3
+         (192 kbps) em assets/audio/ como Nome-Live-vN.mp3 e copie um
+         <article> abaixo. O player, a fila e o "Tocar tudo" desta
+         seção leem o HTML; não há lista em JS. -->
+    <section class="bento__ensaios" id="ensaios" aria-labelledby="heading-ensaios">
+      <header class="session-header">
+        <h2 id="heading-ensaios" class="section-label session-header__title" data-i18n="slEnsaios">Rehearsals</h2>
+        <div class="session-header__bar">
+          <p class="section-note mb-0" data-i18n="ensaiosNote">Studio rehearsals · the first time we played these songs together</p>
+          <button class="btn btn--accent" type="button" data-play-all="ensaios">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
+            <span data-i18n="playAll">Play all</span>
+            <span class="btn__count" data-play-all-count></span>
+          </button>
+        </div>
+      </header>
+      <div class="track-grid" data-tracklist="ensaios">
+
+        <article class="track" data-track data-src="assets/audio/Slide-Live-v1.mp3" data-slug="slide-live" data-tag="rehearsalTag" data-album="slEnsaios">
+          <div class="track__header">
+            <h3 class="track__title">Slide</h3>
+            <span class="track__bpm">132 BPM</span>
+          </div>
+          <div class="track__actions">
+            <button class="btn btn--play" type="button" data-play aria-pressed="false">
+              <svg data-play-icon="play" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-play"/></svg>
+              <svg data-play-icon="pause" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" hidden><use href="#ph-pause"/></svg>
+              <span data-play-label>Play</span>
+            </button>
+          </div>
+          <div class="track__downloads">
+            <a href="assets/audio/Slide-Live-v1.mp3" download>
+              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
+              <span data-i18n="dlMp3">Download song</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="track" data-track data-src="assets/audio/High-Live-v1.mp3" data-slug="high-live" data-tag="rehearsalTag" data-album="slEnsaios">
+          <div class="track__header">
+            <h3 class="track__title">High</h3>
+            <span class="track__bpm">156 BPM</span>
+          </div>
+          <div class="track__actions">
+            <button class="btn btn--play" type="button" data-play aria-pressed="false">
+              <svg data-play-icon="play" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-play"/></svg>
+              <svg data-play-icon="pause" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" hidden><use href="#ph-pause"/></svg>
+              <span data-play-label>Play</span>
+            </button>
+          </div>
+          <div class="track__downloads">
+            <a href="assets/audio/High-Live-v1.mp3" download>
+              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
+              <span data-i18n="dlMp3">Download song</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
     <header class="session-header bento__session">
       <h2 id="heading-preprod" class="section-label session-header__title" data-i18n="slPre">Pre-production</h2>
       <div class="session-header__bar">
         <p class="section-note mb-0" data-i18n="preprodNote">12 tracks · EP split decided after the session</p>
-        <button class="btn btn--accent" type="button" id="playAll">
+        <button class="btn btn--accent" type="button" data-play-all="preprod">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
           <span data-i18n="playAll">Play all</span>
-          <span class="btn__count" id="playAllCount"></span>
+          <span class="btn__count" data-play-all-count></span>
         </button>
       </div>
     </header>
@@ -121,7 +181,7 @@
   </div>
 
   <div class="section listening" aria-labelledby="heading-preprod">
-    <div class="track-grid">
+    <div class="track-grid" data-tracklist="preprod">
 
       <!-- 01 · SLIDE -->
       <article class="track" data-track data-src="assets/audio/Slide-Pre-v2.mp3" data-slug="slide">

@@ -334,8 +334,7 @@
     var mixBtn = dock.querySelector('[data-p="mix"]');
     var seqBtn = dock.querySelector('[data-p="seq"]');
     var mainBtn = dock.querySelector('[data-p="toggle"]');
-    var playAllBtn = document.getElementById('playAll');
-    var playAllCount = document.getElementById('playAllCount');
+    var playAllBtns = Array.prototype.slice.call(document.querySelectorAll('[data-play-all]'));
 
     var index = -1;        /* faixa carregada; -1 = player fechado */
     var sequential = false;
@@ -346,7 +345,16 @@
     }
 
     function nameOf(card) {
-      return card.querySelector('.track__title').textContent.trim();
+      var name = card.querySelector('.track__title').textContent.trim();
+      /* Ensaio e pré-produção têm faixas de mesmo nome: na barra e na
+         fila, a marca diz qual das duas está tocando. */
+      return card.dataset.tag ? name + ' · ' + t(card.dataset.tag, '') : name;
+    }
+
+    /* Lista de faixas a que o card pertence (ensaios, pré-produção). */
+    function groupOf(card) {
+      var list = card.closest('[data-tracklist]');
+      return list ? list.dataset.tracklist : '';
     }
 
     function bpmOf(card) {
@@ -398,6 +406,8 @@
 
       listEl.querySelectorAll('.player__item').forEach(function (item, i) {
         item.classList.toggle('is-current', i === index);
+        /* O nome traz a marca traduzida: refaz a cada troca de idioma. */
+        item.querySelector('.player__name').textContent = nameOf(cards[i]);
       });
 
       if (mainBtn) {
@@ -491,7 +501,7 @@
       navigator.mediaSession.metadata = new window.MediaMetadata({
         title: nameOf(cards[index]),
         artist: 'Oil Can No. 9',
-        album: 'Pre-production'
+        album: t(cards[index].dataset.album || 'slPre', 'Pre-production')
       });
     }
 
@@ -549,15 +559,26 @@
       });
     });
 
-    if (playAllBtn) {
-      if (playAllCount) playAllCount.textContent = String(cards.length);
-      playAllBtn.hidden = cards.length === 0;
-      playAllBtn.addEventListener('click', function () {
+    /* Cada "Tocar tudo" toca a própria lista, do primeiro card dela
+       até o último; o modo contínuo para no fim da lista. */
+    playAllBtns.forEach(function (btn) {
+      var group = btn.dataset.playAll;
+      var first = -1;
+      var count = 0;
+      cards.forEach(function (card, i) {
+        if (groupOf(card) !== group) return;
+        if (first < 0) first = i;
+        count++;
+      });
+      var countEl = btn.querySelector('[data-play-all-count]');
+      if (countEl) countEl.textContent = String(count);
+      btn.hidden = count === 0;
+      btn.addEventListener('click', function () {
         sequential = true;
-        load(0);
+        load(first);
         start();
       });
-    }
+    });
 
     dock.addEventListener('click', function (e) {
       var btn = e.target.closest('[data-p]');
@@ -604,7 +625,8 @@
     audio.addEventListener('pause', render);
 
     audio.addEventListener('ended', function () {
-      if (sequential && index < cards.length - 1 && !(mixer && mixDialog.open)) {
+      var hasNext = index < cards.length - 1 && groupOf(cards[index + 1]) === groupOf(cards[index]);
+      if (sequential && hasNext && !(mixer && mixDialog.open)) {
         load(index + 1);
         start();
       } else {

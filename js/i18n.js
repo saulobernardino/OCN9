@@ -28,6 +28,11 @@ window.OCN9_I18N = {
     heroLine:
       '<strong>3</strong> EPs com <strong>4</strong> faixas (lançamentos em 2027) &nbsp;•&nbsp; Faixas autorais: <strong>12</strong>',
 
+    /* --- ensaios --- */
+    slEnsaios: 'Ensaios',
+    ensaiosNote: 'Ensaios no estúdio · a primeira vez que tocamos estas músicas juntos',
+    rehearsalTag: 'Ensaio',
+
     /* --- pré-produção --- */
     slPre: 'Pré-produção',
     preprodNote: '12 faixas · divisão em EPs definida após a sessão',
@@ -220,6 +225,10 @@ window.OCN9_I18N = {
       '<span class="is-accent">Indie</span> nerve, <span class="is-accent">Britpop</span> swagger, <span class="is-accent">Stoner</span> rust.<br>Born in <span class="is-highlight">Brazil</span>, 2026.',
     heroLine:
       '<strong>3</strong> EPs of <strong>4</strong> tracks (releasing in 2027) &nbsp;•&nbsp; Original tracks: <strong>12</strong>',
+
+    slEnsaios: 'Rehearsals',
+    ensaiosNote: 'Studio rehearsals · the first time we played these songs together',
+    rehearsalTag: 'Rehearsal',
 
     slPre: 'Pre-production',
     preprodNote: '12 tracks · EP split decided after the session',
