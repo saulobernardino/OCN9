@@ -56,9 +56,11 @@
     get.href = full(state.bg, state.mark);
   }
 
-  function renderFiles() {
+  function renderFiles(target) {
+    target = target || list;
+    if (!target) return;
     const t = strings();
-    list.innerHTML = '';
+    target.innerHTML = '';
     BGS.forEach(bg => {
       const group = document.createElement('li');
       group.className = 'stage__file-group';
@@ -80,7 +82,7 @@
         a.append(name, size);
         group.appendChild(a);
       });
-      list.appendChild(group);
+      target.appendChild(group);
     });
   }
 
@@ -110,9 +112,16 @@
 
   dialog.addEventListener('close', () => video.pause());
 
-  /* Troca de idioma com o pop-up aberto: o título e a lista são
-     escritos aqui, então precisam ser refeitos. */
+  /* A lista de downloads também mora direto na vista Fundo de show. */
+  const inline = document.querySelector('[data-stage-files-inline]');
+  renderFiles(inline);
+
+  /* Troca de idioma: o título e as listas são escritos aqui, então
+     precisam ser refeitos. */
   document.querySelectorAll('[data-lang]').forEach(btn => {
-    btn.addEventListener('click', () => { if (dialog.open) show(state.pane); });
+    btn.addEventListener('click', () => {
+      renderFiles(inline);
+      if (dialog.open) show(state.pane);
+    });
   });
 })();

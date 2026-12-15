@@ -54,9 +54,8 @@
 
 <!-- ============================================================
      SPRITE SVG
-     O logotipo fica inline para poder trocar de cor por CSS —
-     só a versão monocromática existe. O símbolo (a lata) é pesado
-     e entra por <img>, em dois arquivos: 2 cores e negativo creme.
+     Ícones Phosphor (regular) e o logotipo inline, que troca de cor
+     por CSS (currentColor). O símbolo é pesado e entra por <img>.
      ============================================================ -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -65,6 +64,26 @@
     <symbol id="ph-pause" viewBox="0 0 256 256"><path d="M200,32H160a16,16,0,0,0-16,16V208a16,16,0,0,0,16,16h40a16,16,0,0,0,16-16V48A16,16,0,0,0,200,32Zm0,176H160V48h40ZM96,32H56A16,16,0,0,0,40,48V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V48A16,16,0,0,0,96,32Zm0,176H56V48H96Z"/></symbol>
     <symbol id="ph-sliders-horizontal" viewBox="0 0 256 256"><path d="M40,88H73a32,32,0,0,0,62,0h81a8,8,0,0,0,0-16H135a32,32,0,0,0-62,0H40a8,8,0,0,0,0,16Zm64-24A16,16,0,1,1,88,80,16,16,0,0,1,104,64ZM216,168H199a32,32,0,0,0-62,0H40a8,8,0,0,0,0,16h97a32,32,0,0,0,62,0h17a8,8,0,0,0,0-16Zm-48,24a16,16,0,1,1,16-16A16,16,0,0,1,168,192Z"/></symbol>
     <symbol id="ph-text-align-left" viewBox="0 0 256 256"><path d="M32,64a8,8,0,0,1,8-8H216a8,8,0,0,1,0,16H40A8,8,0,0,1,32,64Zm8,48H168a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16Zm176,24H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Zm-48,40H40a8,8,0,0,0,0,16H168a8,8,0,0,0,0-16Z"/></symbol>
+    <symbol id="ph-camera" viewBox="0 0 256 256"><path d="M208,56H180.28L166.65,35.56A8,8,0,0,0,160,32H96a8,8,0,0,0-6.65,3.56L75.71,56H48A24,24,0,0,0,24,80V192a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V80A24,24,0,0,0,208,56Zm8,136a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V80a8,8,0,0,1,8-8H80a8,8,0,0,0,6.66-3.56L100.28,48h55.43l13.63,20.44A8,8,0,0,0,176,72h32a8,8,0,0,1,8,8ZM128,88a44,44,0,1,0,44,44A44.05,44.05,0,0,0,128,88Zm0,72a28,28,0,1,1,28-28A28,28,0,0,1,128,160Z"/></symbol>
+    <symbol id="ph-check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol>
+    <symbol id="ph-clipboard-text" viewBox="0 0 256 256"><path d="M168,152a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,152Zm-8-40H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16Zm56-64V216a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V48A16,16,0,0,1,56,32H92.26a47.92,47.92,0,0,1,71.48,0H200A16,16,0,0,1,216,48ZM96,64h64a32,32,0,0,0-64,0ZM200,48H173.25A47.93,47.93,0,0,1,176,64v8a8,8,0,0,1-8,8H88a8,8,0,0,1-8-8V64a47.93,47.93,0,0,1,2.75-16H56V216H200Z"/></symbol>
+    <symbol id="ph-copy" viewBox="0 0 256 256"><path d="M216,32H88a8,8,0,0,0-8,8V80H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H168a8,8,0,0,0,8-8V176h40a8,8,0,0,0,8-8V40A8,8,0,0,0,216,32ZM160,208H48V96H160Zm48-48H176V88a8,8,0,0,0-8-8H96V48H208Z"/></symbol>
+    <symbol id="ph-flag" viewBox="0 0 256 256"><path d="M42.76,50A8,8,0,0,0,40,56V224a8,8,0,0,0,16,0V179.77c26.79-21.16,49.87-9.75,76.45,3.41,16.4,8.11,34.06,16.85,53,16.85,13.93,0,28.54-4.75,43.82-18a8,8,0,0,0,2.76-6V56A8,8,0,0,0,218.76,50c-28,24.23-51.72,12.49-79.21-1.12C111.07,34.76,78.78,18.79,42.76,50ZM216,172.25c-26.79,21.16-49.87,9.74-76.45-3.41-25-12.35-52.81-26.13-83.55-8.4V59.79c26.79-21.16,49.87-9.75,76.45,3.4,25,12.35,52.82,26.13,83.55,8.4Z"/></symbol>
+    <symbol id="ph-guitar" viewBox="0 0 256 256"><path d="M249.66,46.34l-40-40a8,8,0,0,0-11.31,11.32L200.69,20,140.52,80.16C117.73,68.3,92.21,69.29,76.75,84.74a42.27,42.27,0,0,0-9.39,14.37A8.24,8.24,0,0,1,59.81,104c-14.59.49-27.26,5.72-36.65,15.11C11.08,131.22,6,148.6,8.74,168.07,11.4,186.7,21.07,205.15,36,220s33.34,24.56,52,27.22A71.13,71.13,0,0,0,98.1,248c15.32,0,28.83-5.23,38.76-15.16,9.39-9.39,14.62-22.06,15.11-36.65a8.24,8.24,0,0,1,4.92-7.55,42.12,42.12,0,0,0,14.37-9.39c15.45-15.46,16.44-41,4.58-63.77L236,55.31l2.34,2.34a8,8,0,1,0,11.32-11.31ZM160,167.93a26.12,26.12,0,0,1-8.95,5.83,24.24,24.24,0,0,0-15,21.89c-.36,10.46-4,19.41-10.43,25.88-8.44,8.43-21,11.95-35.36,9.89C75,229.25,59.73,221.19,47.27,208.73S26.75,181,24.58,165.81c-2-14.37,1.46-26.92,9.89-35.36C40.94,124,49.89,120.37,60.35,120h0a24.22,24.22,0,0,0,21.89-15,26.12,26.12,0,0,1,5.83-9c5.49-5.49,13-8.13,21.38-8.13a49.38,49.38,0,0,1,19.13,4.19L108.5,112.19a32,32,0,1,0,35.31,35.31l20.08-20.08C170.41,142.71,169.47,158.41,160,167.93Zm-10.4-61.48a72.9,72.9,0,0,1,5.93,6.75l-15.42,15.42a32.22,32.22,0,0,0-12.68-12.68l15.42-15.43A73,73,0,0,1,149.55,106.45ZM112,128a16,16,0,0,1,16,16h0a16,16,0,1,1-16-16Zm48.85-32.85a86.94,86.94,0,0,0-6.68-6L176,67.31,188.69,80l-21.83,21.82A86.94,86.94,0,0,0,160.86,95.14ZM200,68.68,187.32,56,212,31.31,224.69,44ZM93.66,194.33a8,8,0,0,1-11.31,11.32l-32-32a8,8,0,0,1,11.32-11.31Z"/></symbol>
+    <symbol id="ph-headphones" viewBox="0 0 256 256"><path d="M201.89,54.66A103.43,103.43,0,0,0,128.79,24H128A104,104,0,0,0,24,128v56a24,24,0,0,0,24,24H64a24,24,0,0,0,24-24V144a24,24,0,0,0-24-24H40.36A88,88,0,0,1,128,40h.67a87.71,87.71,0,0,1,87,80H192a24,24,0,0,0-24,24v40a24,24,0,0,0,24,24h16a24,24,0,0,0,24-24V128A103.41,103.41,0,0,0,201.89,54.66ZM64,136a8,8,0,0,1,8,8v40a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V136Zm152,48a8,8,0,0,1-8,8H192a8,8,0,0,1-8-8V144a8,8,0,0,1,8-8h24Z"/></symbol>
+    <symbol id="ph-house" viewBox="0 0 256 256"><path d="M219.31,108.68l-80-80a16,16,0,0,0-22.62,0l-80,80A15.87,15.87,0,0,0,32,120v96a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V160h32v56a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V120A15.87,15.87,0,0,0,219.31,108.68ZM208,208H160V152a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8v56H48V120l80-80,80,80Z"/></symbol>
+    <symbol id="ph-images" viewBox="0 0 256 256"><path d="M216,40H72A16,16,0,0,0,56,56V72H40A16,16,0,0,0,24,88V200a16,16,0,0,0,16,16H184a16,16,0,0,0,16-16V184h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM72,56H216v62.75l-10.07-10.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L72,109.37ZM184,200H40V88H56v80a16,16,0,0,0,16,16H184Zm32-32H72V132l36-36,49.66,49.66a8,8,0,0,0,11.31,0L194.63,120,216,141.38V168ZM160,84a12,12,0,1,1,12,12A12,12,0,0,1,160,84Z"/></symbol>
+    <symbol id="ph-list" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></symbol>
+    <symbol id="ph-microphone-stage" viewBox="0 0 256 256"><path d="M168,16A72.07,72.07,0,0,0,96,88a73.29,73.29,0,0,0,.63,9.42L27.12,192.22A15.93,15.93,0,0,0,28.71,213L43,227.29a15.93,15.93,0,0,0,20.78,1.59l94.81-69.53A73.29,73.29,0,0,0,168,160a72,72,0,1,0,0-144Zm56,72a55.72,55.72,0,0,1-11.16,33.52L134.49,43.16A56,56,0,0,1,224,88ZM54.32,216,40,201.68,102.14,117A72.37,72.37,0,0,0,139,153.86ZM112,88a55.67,55.67,0,0,1,11.16-33.51l78.34,78.34A56,56,0,0,1,112,88Zm-2.35,58.34a8,8,0,0,1,0,11.31l-8,8a8,8,0,1,1-11.31-11.31l8-8A8,8,0,0,1,109.67,146.33Z"/></symbol>
+    <symbol id="ph-monitor-play" viewBox="0 0 256 256"><path d="M208,40H48A24,24,0,0,0,24,64V176a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V64A24,24,0,0,0,208,40Zm8,136a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V64a8,8,0,0,1,8-8H208a8,8,0,0,1,8,8Zm-48,48a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,224Zm-3.56-110.66-48-32A8,8,0,0,0,104,88v64a8,8,0,0,0,12.44,6.66l48-32a8,8,0,0,0,0-13.32ZM120,137.05V103l25.58,17Z"/></symbol>
+    <symbol id="ph-moon" viewBox="0 0 256 256"><path d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></symbol>
+    <symbol id="ph-newspaper" viewBox="0 0 256 256"><path d="M88,112a8,8,0,0,1,8-8h80a8,8,0,0,1,0,16H96A8,8,0,0,1,88,112Zm8,40h80a8,8,0,0,0,0-16H96a8,8,0,0,0,0,16ZM232,64V184a24,24,0,0,1-24,24H32A24,24,0,0,1,8,184.11V88a8,8,0,0,1,16,0v96a8,8,0,0,0,16,0V64A16,16,0,0,1,56,48H216A16,16,0,0,1,232,64Zm-16,0H56V184a23.84,23.84,0,0,1-1.37,8H208a8,8,0,0,0,8-8Z"/></symbol>
+    <symbol id="ph-palette" viewBox="0 0 256 256"><path d="M200.77,53.89A103.27,103.27,0,0,0,128,24h-1.07A104,104,0,0,0,24,128c0,43,26.58,79.06,69.36,94.17A32,32,0,0,0,136,192a16,16,0,0,1,16-16h46.21a31.81,31.81,0,0,0,31.2-24.88,104.43,104.43,0,0,0,2.59-24A103.28,103.28,0,0,0,200.77,53.89Zm13,93.71A15.89,15.89,0,0,1,198.21,160H152a32,32,0,0,0-32,32,16,16,0,0,1-21.31,15.07C62.49,194.3,40,164,40,128a88,88,0,0,1,87.09-88h.9a88.35,88.35,0,0,1,88,87.25A88.86,88.86,0,0,1,213.81,147.6ZM140,76a12,12,0,1,1-12-12A12,12,0,0,1,140,76ZM96,100A12,12,0,1,1,84,88,12,12,0,0,1,96,100Zm0,56a12,12,0,1,1-12-12A12,12,0,0,1,96,156Zm88-56a12,12,0,1,1-12-12A12,12,0,0,1,184,100Z"/></symbol>
+    <symbol id="ph-sun" viewBox="0 0 256 256"><path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></symbol>
+    <symbol id="ph-t-shirt" viewBox="0 0 256 256"><path d="M247.59,61.22,195.83,33A8,8,0,0,0,192,32H160a8,8,0,0,0-8,8,24,24,0,0,1-48,0,8,8,0,0,0-8-8H64a8,8,0,0,0-3.84,1L8.41,61.22A15.76,15.76,0,0,0,1.82,82.48l19.27,36.81A16.37,16.37,0,0,0,35.67,128H56v80a16,16,0,0,0,16,16H184a16,16,0,0,0,16-16V128h20.34a16.37,16.37,0,0,0,14.58-8.71l19.27-36.81A15.76,15.76,0,0,0,247.59,61.22ZM35.67,112a.62.62,0,0,1-.41-.13L16.09,75.26,56,53.48V112ZM184,208H72V48h16.8a40,40,0,0,0,78.38,0H184Zm36.75-96.14a.55.55,0,0,1-.41.14H200V53.48l39.92,21.78Z"/></symbol>
+    <symbol id="ph-vinyl-record" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm0-144a56.06,56.06,0,0,0-56,56,8,8,0,0,1-16,0,72.08,72.08,0,0,1,72-72,8,8,0,0,1,0,16Zm72,56a72.08,72.08,0,0,1-72,72,8,8,0,0,1,0-16,56.06,56.06,0,0,0,56-56,8,8,0,0,1,16,0Zm-40,0a32,32,0,1,0-32,32A32,32,0,0,0,160,128Zm-48,0a16,16,0,1,1,16,16A16,16,0,0,1,112,128Z"/></symbol>
+    <symbol id="ph-waveform" viewBox="0 0 256 256"><path d="M56,96v64a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0ZM88,24a8,8,0,0,0-8,8V224a8,8,0,0,0,16,0V32A8,8,0,0,0,88,24Zm40,32a8,8,0,0,0-8,8V192a8,8,0,0,0,16,0V64A8,8,0,0,0,128,56Zm40,32a8,8,0,0,0-8,8v64a8,8,0,0,0,16,0V96A8,8,0,0,0,168,88Zm40-16a8,8,0,0,0-8,8v96a8,8,0,0,0,16,0V80A8,8,0,0,0,208,72Z"/></symbol>
+    <symbol id="ph-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol>
     <g id="ocn9-logo">
 <path d="M556.619 0C563.299 2.39626e-08 566.639 0.00050211 569.335 1.22363C571.711 2.30176 573.729 4.0369 575.153 6.22363C576.767 8.70513 577.271 12.0076 578.275 18.6113L599.235 148.081C599.907 152.504 600.243 154.716 599.799 157.028C599.441 158.893 598.443 161.145 597.303 162.664C595.889 164.547 594.28 165.616 591.064 167.752C545.043 198.31 424.626 247.773 300.99 248.296L300.986 248.301C300.657 248.301 300.327 248.3 299.999 248.299C299.672 248.3 299.344 248.301 299.016 248.301L299.013 248.299L299.01 248.296C175.374 247.773 54.9576 198.31 8.93668 167.752C5.72008 165.616 4.11096 164.547 2.69742 162.664C1.55725 161.145 0.559604 158.893 0.201329 157.028C-0.242777 154.716 0.093272 152.504 0.765782 148.081L21.7267 18.6113C22.7308 12.0078 23.2324 8.7051 24.8468 6.22363C26.2699 4.03673 28.2893 2.30184 30.6652 1.22363C33.3612 0.000410795 36.7024 1.66684e-08 43.382 0H556.619ZM322.55 199.301C318.53 199.301 315.035 202.445 315.035 206.9C315.035 211.617 318.53 214.675 322.55 214.675C326.744 214.675 330.239 211.617 330.239 206.9C330.239 202.446 326.744 199.301 322.55 199.301ZM282.232 171.436C264.056 171.436 254.619 178.861 254.619 193.012C254.619 207.25 264.057 214.587 282.232 214.587C300.319 214.587 309.844 207.25 309.844 193.012C309.844 178.861 300.319 171.436 282.232 171.436ZM377.822 164.011C361.832 164.011 353.705 172.047 353.705 180.782C353.705 190.653 363.23 195.545 373.803 195.545C378.172 195.545 382.104 194.671 385.249 192.662V197.117C385.249 204.979 382.977 208.385 378.259 208.385C373.453 208.385 371.356 205.065 371.356 201.746C371.356 201.222 371.443 200.698 371.53 200.174H354.666C354.579 200.785 354.491 201.397 354.491 202.009C354.492 209.433 363.754 214.587 378.259 214.587C395.648 214.587 404.822 202.445 404.822 188.644C404.822 174.93 393.551 164.011 377.822 164.011ZM195.913 162.264L195.389 213.714H203.428V178.511L225.797 213.714H246.157V162.264H237.944V197.204L216.273 162.264H195.913ZM282.232 177.463C286.688 177.463 288.785 180.957 288.785 193.012C288.785 205.153 286.688 208.647 282.232 208.647C277.688 208.647 275.591 205.153 275.591 193.012C275.591 180.957 277.688 177.463 282.232 177.463ZM379.483 172.134C382.803 172.134 385.249 174.58 385.249 179.733C385.249 185.062 382.803 187.421 379.483 187.421C376.075 187.421 373.453 185.062 373.453 179.733C373.453 174.58 376.075 172.134 379.483 172.134ZM107.229 23.1982C68.3698 23.1983 46.9251 48.8167 46.925 79.3281C46.925 109.552 68.3696 135.026 107.229 135.026C146.232 135.026 167.82 109.552 167.82 79.3281C167.82 48.8167 146.231 23.1983 107.229 23.1982ZM327.655 23.1982C289.804 23.1982 267.352 48.2416 267.352 79.041C267.352 110.704 288.653 135.026 327.655 135.026C354.406 135.026 370.903 122.89 379.735 109.054C383.264 122.609 392.469 134.307 410.92 134.307C433.947 134.306 443.446 111.135 443.446 100.772H446.901C446.901 118.043 435.387 125.096 435.387 129.989C435.387 131.86 435.674 132.868 439.56 132.868H466.33V58.0283H435.387V85.373C435.387 100.629 428.91 109.408 421.138 109.408C413.798 109.408 408.905 102.5 408.904 91.2744C408.904 84.3662 411.927 77.4573 416.964 77.457C420.706 77.4571 422.289 81.631 422.289 84.6533C422.289 85.8046 422.146 86.9562 421.714 88.1074C425.888 87.3877 430.062 83.5016 430.062 74.7227C430.062 65.08 423.009 55.8693 408.761 55.8691C390.627 55.8691 377.961 72.1322 377.961 94.584C377.961 96.6086 378.058 98.6684 378.265 100.73L352.697 95.7354C348.092 103.939 339.457 108.833 328.087 108.833C314.99 108.833 300.166 99.9095 300.166 79.041C300.166 59.0358 312.975 48.8164 327.655 48.8164C338.881 48.8165 347.229 54.142 351.979 62.7773L381.338 53.71C372.559 37.303 353.993 23.1983 327.655 23.1982ZM208.66 132.868H239.604V24.9258H208.66V132.868ZM527.217 55.8691C505.341 55.8694 494.979 77.8896 494.979 89.4033H491.525C491.525 72.5645 503.038 64.936 503.038 60.1865C503.038 59.0352 502.75 58.0283 499.008 58.0283H472.095V132.868H503.038V99.334C503.038 86.0932 506.925 80.7676 513.977 80.7676C521.604 80.7677 524.339 86.6686 524.339 100.341V132.868H555.282V92.8574C555.282 73.4279 549.669 55.8692 527.217 55.8691ZM170.309 132.867H201.252V58.0283H170.309V132.867ZM108.092 48.8164C124.499 48.8164 135.006 60.6186 135.006 79.1846C135.006 97.4626 124.499 109.408 108.092 109.408C91.1093 109.408 79.7395 97.4626 79.7394 79.1846C79.7395 60.6187 91.1092 48.8165 108.092 48.8164ZM185.709 22.335C176.066 22.335 168.582 28.5241 168.582 36.2959C168.582 44.0675 176.067 50.2559 185.709 50.2559C195.208 50.2556 202.835 44.0673 202.835 36.2959C202.835 28.5242 195.208 22.3352 185.709 22.335Z" fill="currentColor"/>
 </g>
@@ -72,56 +91,116 @@
 </svg>
 
 <!-- ============================================================
-     NAVEGAÇÃO
+     ESTRUTURA
+     Menu lateral fixo + uma vista por vez. A vista ativa sai do
+     hash (#ensaios, #demos…); sem hash, abre o Início. Item "em
+     breve" fica no menu, desabilitado, sem vista.
      ============================================================ -->
-<div class="site-prefs">
-  <button type="button" data-lang="pt" aria-pressed="false" lang="pt">PT</button>
-  <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
-  <button type="button" data-theme-toggle aria-pressed="true" data-i18n-aria="themeLabel" aria-label="Dark mode">
-    <svg data-theme-icon="light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true" hidden>
-      <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/>
-    </svg>
-    <svg data-theme-icon="dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
-      <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
-    </svg>
-  </button>
-</div>
+<div class="shell">
 
-<main class="page" id="main">
+  <header class="topbar">
+    <button class="topbar__btn" type="button" data-nav-open aria-controls="sidebar" aria-expanded="false" data-i18n-aria="navOpen" aria-label="Open menu">
+      <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-list"/></svg>
+    </button>
+    <a class="topbar__brand" href="#inicio" aria-label="Oil Can No. 9"><svg viewBox="0 0 600 249" aria-hidden="true"><use href="#ocn9-logo"/></svg></a>
+  </header>
 
-<section class="page-section" id="panel-preprod" aria-labelledby="heading-preprod" tabindex="-1">
-
-  <div class="section bento">
-    <header class="hero bento__photo">
-      <img class="hero__photo" src="assets/photos/photo-header.webp" width="1672" height="941"
-           alt="The three members of Oil Can No. 9 at night, under the lights of a petrol station canopy" fetchpriority="high">
-      <canvas class="hero__noise" aria-hidden="true"></canvas>
-      <div class="hero__content">
-        <svg class="hero__logo" viewBox="0 0 600 249" role="img" aria-label="Oil Can No. 9">
-          <use href="#ocn9-logo"/>
-        </svg>
-      </div>
-    </header>
-    <div class="bento__intro">
-      <p class="masthead__tagline masthead__tagline--solo" data-i18n="tagline"><span class="is-accent">Indie</span> nerve, <span class="is-accent">Britpop</span> swagger, <span class="is-accent">Stoner</span> rust.<br>Born in <span class="is-highlight">Brazil</span>, 2026.</p>
-      <p class="masthead__stats" data-i18n="heroLine"><strong>3</strong> EPs of <strong>4</strong> tracks (releasing in 2027) &nbsp;•&nbsp; Original tracks: <strong>12</strong></p>
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar__head">
+      <a class="sidebar__brand" href="#inicio" data-nav="inicio" aria-label="Oil Can No. 9">
+        <svg viewBox="0 0 600 249" aria-hidden="true"><use href="#ocn9-logo"/></svg>
+      </a>
+      <button class="sidebar__close" type="button" data-nav-close data-i18n-aria="navClose" aria-label="Close menu">
+        <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-x"/></svg>
+      </button>
     </div>
-    <!-- ENSAIOS
-         Gravações de ensaio no estúdio. Faixa nova: solte o MP3
-         (192 kbps) em assets/audio/ como Nome-Live-vN.mp3 e copie um
-         <article> abaixo. O player, a fila e o "Tocar tudo" desta
-         seção leem o HTML; não há lista em JS. -->
-    <section class="bento__ensaios" id="ensaios" aria-labelledby="heading-ensaios">
-      <header class="session-header">
-        <h2 id="heading-ensaios" class="section-label session-header__title" data-i18n="slEnsaios">Rehearsals</h2>
-        <div class="session-header__bar">
-          <p class="section-note mb-0" data-i18n="ensaiosNote">Studio rehearsals · the first time we played these songs together</p>
-          <button class="btn btn--accent" type="button" data-play-all="ensaios">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
-            <span data-i18n="playAll">Play all</span>
-            <span class="btn__count" data-play-all-count></span>
-          </button>
+    <nav class="nav" data-i18n-aria="navLabel" aria-label="Sections">
+      <ul class="nav__list nav__list--top">
+          <li><a class="nav__item" href="#inicio" data-nav="inicio"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-house"/></svg><span data-i18n="navHome">Overview</span></a></li>
+      </ul>
+      <div class="nav__group">
+        <p class="nav__label" data-i18n="navAudio">Audio</p>
+        <ul class="nav__list">
+          <li><span class="nav__item is-soon" aria-disabled="true"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-microphone-stage"/></svg><span data-i18n="navRec">Recordings</span><span class="nav__soon" data-i18n="soonShort">Soon</span></span></li>
+          <li><a class="nav__item" href="#ensaios" data-nav="ensaios"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-guitar"/></svg><span data-i18n="slEnsaios">Rehearsals</span></a></li>
+          <li><a class="nav__item" href="#demos" data-nav="demos"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-waveform"/></svg><span data-i18n="navDemos">Demos</span></a></li>
+        </ul>
+      </div>
+      <div class="nav__group">
+        <p class="nav__label" data-i18n="navShows">Shows</p>
+        <ul class="nav__list">
+          <li><a class="nav__item" href="#fundo-de-show" data-nav="fundo-de-show"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-monitor-play"/></svg><span data-i18n="navBackdrop">Stage backdrop</span></a></li>
+          <li><span class="nav__item is-soon" aria-disabled="true"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-clipboard-text"/></svg><span data-i18n="navRider">Technical rider</span><span class="nav__soon" data-i18n="soonShort">Soon</span></span></li>
+        </ul>
+      </div>
+      <div class="nav__group">
+        <p class="nav__label" data-i18n="navPress">Visual & press</p>
+        <ul class="nav__list">
+          <li><span class="nav__item is-soon" aria-disabled="true"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-newspaper"/></svg><span data-i18n="navRelease">Press release</span><span class="nav__soon" data-i18n="soonShort">Soon</span></span></li>
+          <li><span class="nav__item is-soon" aria-disabled="true"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-camera"/></svg><span data-i18n="navPhotos">Photos</span><span class="nav__soon" data-i18n="soonShort">Soon</span></span></li>
+          <li><a class="nav__item" href="#marca" data-nav="marca"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-palette"/></svg><span data-i18n="navBrand">Logo, symbol & colours</span></a></li>
+          <li><a class="nav__item" href="#merch" data-nav="merch"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-t-shirt"/></svg><span data-i18n="slMerch">Merchandise</span></a></li>
+        </ul>
+      </div>
+      <div class="nav__group">
+        <p class="nav__label" data-i18n="navConcept">Concept</p>
+        <ul class="nav__list">
+          <li><a class="nav__item" href="#objetivos" data-nav="objetivos"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-flag"/></svg><span data-i18n="navGoals">Initial goals</span></a></li>
+          <li><a class="nav__item" href="#moodboard" data-nav="moodboard"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-images"/></svg><span data-i18n="slMood">Visual moodboard</span></a></li>
+          <li><a class="nav__item" href="#referencias" data-nav="referencias"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-headphones"/></svg><span data-i18n="navRefs">Sonic references</span></a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="sidebar__foot">
+      <div class="site-prefs">
+        <button type="button" data-lang="pt" aria-pressed="false" lang="pt">PT</button>
+        <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" data-theme-toggle aria-pressed="true" data-i18n-aria="themeLabel" aria-label="Dark mode">
+          <svg data-theme-icon="light" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" hidden><use href="#ph-sun"/></svg>
+          <svg data-theme-icon="dark" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-moon"/></svg>
+        </button>
+      </div>
+      <p class="sidebar__meta" data-i18n="footerMeta">project · v0.3 · 2026–2027</p>
+    </div>
+  </aside>
+  <div class="scrim" data-nav-close hidden></div>
+
+<main class="content" id="main" tabindex="-1">
+
+  <!-- INÍCIO -->
+  <section class="view" aria-label="Oil Can No. 9" data-view="inicio">
+    <div class="bento">
+      <header class="hero bento__photo">
+        <img class="hero__photo" src="assets/photos/photo-header.webp" width="1672" height="941"
+             alt="The three members of Oil Can No. 9 at night, under the lights of a petrol station canopy" fetchpriority="high">
+        <canvas class="hero__noise" aria-hidden="true"></canvas>
+        <div class="hero__content">
+          <svg class="hero__logo" viewBox="0 0 600 249" role="img" aria-label="Oil Can No. 9">
+            <use href="#ocn9-logo"/>
+          </svg>
         </div>
+      </header>
+      <div class="bento__intro">
+        <p class="masthead__tagline masthead__tagline--solo" data-i18n="tagline"><span class="is-accent">Indie</span> nerve, <span class="is-accent">Britpop</span> swagger, <span class="is-accent">Stoner</span> rust.<br>Born in <span class="is-highlight">Brazil</span>, 2026.</p>
+        <p class="masthead__stats" data-i18n="heroLine"><strong>3</strong> EPs of <strong>4</strong> tracks (releasing in 2027) &nbsp;•&nbsp; Original tracks: <strong>12</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENSAIOS
+       Gravações de ensaio no estúdio. Faixa nova: solte o MP3
+       (192 kbps) em assets/audio/ como Nome-Live-vN.mp3 e copie um
+       <article> abaixo. O player, a fila e o "Tocar tudo" desta
+       vista leem o HTML; não há lista em JS. -->
+  <section class="view" aria-labelledby="h-ensaios" data-view="ensaios" hidden>
+      <header class="view__head">
+        <h1 class="view__title" id="h-ensaios" data-i18n="slEnsaios">Rehearsals</h1>
+        <p class="view__note" data-i18n="ensaiosNote">Studio rehearsals · the first time we played these songs together</p>
+        <button class="btn btn--accent view__action" type="button" data-play-all="ensaios">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
+          <span data-i18n="playAll">Play all</span>
+          <span class="btn__count" data-play-all-count></span>
+        </button>
       </header>
       <div class="track-grid" data-tracklist="ensaios">
 
@@ -165,25 +244,22 @@
           </div>
         </article>
       </div>
-    </section>
-    <header class="session-header bento__session">
-      <h2 id="heading-preprod" class="section-label session-header__title" data-i18n="slPre">Pre-production</h2>
-      <div class="session-header__bar">
-        <p class="section-note mb-0" data-i18n="preprodNote">12 tracks · EP split decided after the session</p>
-        <button class="btn btn--accent" type="button" data-play-all="preprod">
+  </section>
+
+  <!-- DEMOS (pré-produção) -->
+  <section class="view" aria-labelledby="h-demos" data-view="demos" hidden>
+      <header class="view__head">
+        <h1 class="view__title" id="h-demos" data-i18n="navDemos">Demos</h1>
+        <p class="view__note" data-i18n="preprodNote">12 tracks · EP split decided after the session</p>
+        <button class="btn btn--accent view__action" type="button" data-play-all="preprod">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
           <span data-i18n="playAll">Play all</span>
           <span class="btn__count" data-play-all-count></span>
         </button>
-      </div>
-    </header>
-    <p class="tuning bento__tuning" data-i18n="tuning"><strong>Tuning</strong> Half a step down, E&#9837; standard: D# G# C# F# A# D#</p>
-  </div>
-
-  <div class="section listening" aria-labelledby="heading-preprod">
+      </header>
+    <p class="tuning" data-i18n="tuning"><strong>Tuning</strong> Half a step down, E&#9837; standard: D# G# C# F# A# D#</p>
     <div class="track-grid" data-tracklist="preprod">
 
-      <!-- 01 · SLIDE -->
       <article class="track" data-track data-src="assets/audio/Slide-Pre-v2.mp3" data-slug="slide">
         <div class="track__header">
           <h3 class="track__title">Slide</h3>
@@ -710,85 +786,15 @@ o que viver?</div>
       </article>
 
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="page-section" id="panel-plano" aria-labelledby="heading-plano" tabindex="-1">
-  <div class="section editorial">
-    <h2 class="section-label editorial__title" id="heading-plano" data-i18n="navCon">Concept & plan</h2>
-    <div class="editorial__grid editorial__grid--plan">
-      <article class="editorial__card">
-        <h3 data-i18n="planRecord">Record live</h3>
-        <p data-i18n="planRecordText">Bass, drums and guitar. Twelve tracks in one session.</p>
-      </article>
-      <article class="editorial__card">
-        <h3 data-i18n="planRelease">Release in 2027</h3>
-        <p data-i18n="planReleaseText">Three four-track EPs. Finish the mix, master and visuals one EP at a time.</p>
-      </article>
-      <article class="editorial__card">
-        <h3 data-i18n="planStage">Take it to the stage</h3>
-        <p data-i18n="planStageText">Play the original set live. Bring all twelve tracks together on streaming and cassette.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="page-section" id="panel-visual" aria-labelledby="heading-visual" tabindex="-1">
-  <div class="section editorial">
-    <h2 class="section-label editorial__title" id="heading-visual" data-i18n="navVis">Visual identity</h2>
-    <div class="editorial__grid editorial__grid--brand">
-      <article class="editorial__card editorial__mark stage-black">
-        <h3 data-i18n="slLogo">Logo</h3>
-        <svg class="logo logo--inherit" viewBox="0 0 600 249" role="img" aria-label="Oil Can No. 9"><use href="#ocn9-logo"/></svg>
-      </article>
-      <article class="editorial__card editorial__mark stage-blue">
-        <h3 data-i18n="slSymbol">Symbol</h3>
-        <img src="assets/logo/symbol-can-negative.svg" alt="Oil Can No. 9" loading="lazy">
-      </article>
-      <article class="editorial__card">
-        <h3 data-i18n="slPal">Palette</h3>
-        <div class="palette">
-      <div class="swatch">
-        <div class="swatch__chip" style="background:#f4f2ee;box-shadow:inset 0 0 0 1px var(--border-default)"></div>
-        <div class="swatch__meta">
-          <p class="swatch__name">Creme</p>
-          <p class="swatch__hex">#F4F2EE</p>
-        </div>
-      </div>
-      <div class="swatch">
-        <div class="swatch__chip" style="background:#11171a"></div>
-        <div class="swatch__meta">
-          <p class="swatch__name">Preto</p>
-          <p class="swatch__hex">#11171A</p>
-        </div>
-      </div>
-      <div class="swatch">
-        <div class="swatch__chip" style="background:#0a6366"></div>
-        <div class="swatch__meta">
-          <p class="swatch__name">Azul petróleo</p>
-          <p class="swatch__hex">#0A6366</p>
-        </div>
-      </div>
-      <div class="swatch">
-        <div class="swatch__chip" style="background:#b8352c"></div>
-        <div class="swatch__meta">
-          <p class="swatch__name">Vermelho</p>
-          <p class="swatch__hex">#B8352C</p>
-        </div>
-      </div>
-    </div>
-      </article>
-      <article class="editorial__card">
-        <h3 data-i18n="slTipo">Typography</h3>
-        <p class="type-specimen__sample type-specimen__sample--ui-display">Dx Ruiga</p>
-        <p class="type-specimen__meta" data-i18n="tipoUiWeights">SemiBold · headings and text</p>
-        <p class="wordmark name-specimen">Oil Can <span class="wordmark__no9">No. 9</span></p>
-        <dl class="name-specimen__rules">
-          <div><dt class="wordmark">Oil Can</dt><dd>DT Getai Grotesk Display Black · −6%</dd></div>
-          <div><dt class="wordmark"><span class="wordmark__no9">No. 9</span></dt><dd>Quilon Bold · −4%</dd></div>
-        </dl>
-      </article>
-      <div class="bento__oil editorial__wide" data-oil>
+  <!-- FUNDO DE SHOW -->
+  <section class="view" aria-labelledby="h-fundo-de-show" data-view="fundo-de-show" hidden>
+      <header class="view__head">
+        <h1 class="view__title" id="h-fundo-de-show" data-i18n="navBackdrop">Stage backdrop</h1>
+        <p class="view__note" data-i18n="stageNote">1920×1080, H.264 MP4, 30 fps, 30 s seamless loop. With the logo or symbol, the mark fades in at 0:08, holds, flickers at 0:18 and goes out.</p>
+      </header>
+    <div class="bento__oil" data-oil>
         <svg viewBox="0 0 260 180" preserveAspectRatio="xMidYMid meet" focusable="false" aria-hidden="true">
           <defs>
             <filter id="ocn9-oil" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
@@ -807,99 +813,262 @@ o que viver?</div>
             <circle class="oil__pointer" cx="153" cy="122" r="20" data-oil-pointer/>
           </g>
         </svg>
-        <div class="oil__bar">
-          <p class="oil__label" data-i18n="stageLabel">Stage backdrop · LED wall · 30 s loop</p>
-          <div class="oil__actions">
-            <button class="btn oil__btn" type="button" data-stage-open="preview" aria-haspopup="dialog" aria-controls="stageDialog">
-              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-play"/></svg>
-              <span data-i18n="stagePreview">Previews</span>
-            </button>
-            <button class="btn oil__btn" type="button" data-stage-open="download" aria-haspopup="dialog" aria-controls="stageDialog">
-              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
-              <span data-i18n="stageDownload">Download backdrops</span>
-            </button>
-          </div>
+      <div class="oil__bar">
+        <p class="oil__label" data-i18n="stageLabel">Stage backdrop · LED wall · 30 s loop</p>
+        <div class="oil__actions">
+          <button class="btn oil__btn" type="button" data-stage-open="preview" aria-haspopup="dialog" aria-controls="stageDialog">
+            <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-play"/></svg>
+            <span data-i18n="stagePreview">Previews</span>
+          </button>
         </div>
       </div>
-      <article class="editorial__card editorial__wide editorial__gallery">
-        <h3 data-i18n="slMood">Visual moodboard</h3>
-        <div class="moodboard" id="moodboard"></div>
-      </article>
-      <article class="editorial__card editorial__wide editorial__gallery">
-        <h3 data-i18n="slMerch">Merch</h3>
-        <div class="merch-grid">
+    </div>
+    <ul class="stage__files stage__files--inline" data-stage-files-inline></ul>
+  </section>
+
+  <!-- LOGOTIPO, SÍMBOLO E CORES
+       Arquivos em assets/press/, gerados a partir de assets/logo/
+       (SVG copiado; com fundo = margem de 25%; PNG pelo Chrome
+       headless, 4x no logo e 2x no símbolo). O .zip junta todos. -->
+  <section class="view" aria-labelledby="h-marca" data-view="marca" hidden>
+      <header class="view__head">
+        <h1 class="view__title" id="h-marca" data-i18n="navBrand">Logo, symbol & colours</h1>
+        <p class="view__note" data-i18n="brandNote">Ready-to-use files. Logo and symbol never appear together in the same visual field.</p>
+        <a class="btn btn--accent view__action" href="assets/press/OCN9-kit-marca.zip" download>
+          <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
+          <span data-i18n="brandKit">Download all (.zip)</span>
+        </a>
+      </header>
+    <h2 class="view__sub" data-i18n="slLogo">Logo</h2>
+    <div class="asset-grid">
+        <article class="asset">
+          <div class="asset__stage stage-black"><svg class="asset__logo" viewBox="0 0 600 249" role="img" aria-label="Oil Can No. 9"><use href="#ocn9-logo"/></svg></div>
+          <div class="asset__body">
+            <h3 class="asset__name" data-i18n="assetLogoCream">Logo — cream</h3>
+            <div class="asset__row">
+              <span class="asset__kind" data-i18n="assetClear">No background</span>
+              <a class="btn asset__dl" href="assets/press/OCN9-logo-creme.svg" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>SVG</a>
+              <a class="btn asset__dl" href="assets/press/OCN9-logo-creme.png" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>PNG</a>
+            </div>
+            <div class="asset__row">
+              <span class="asset__kind" data-i18n="assetOnBlack">On black</span>
+              <a class="btn asset__dl" href="assets/press/OCN9-logo-creme-fundo-preto.svg" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>SVG</a>
+              <a class="btn asset__dl" href="assets/press/OCN9-logo-creme-fundo-preto.png" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>PNG</a>
+            </div>
+          </div>
+        </article>
+        <article class="asset">
+          <div class="asset__stage stage-cream"><svg class="asset__logo" viewBox="0 0 600 249" role="img" aria-label="Oil Can No. 9"><use href="#ocn9-logo"/></svg></div>
+          <div class="asset__body">
+            <h3 class="asset__name" data-i18n="assetLogoInk">Logo — black</h3>
+            <div class="asset__row">
+              <span class="asset__kind" data-i18n="assetClear">No background</span>
+              <a class="btn asset__dl" href="assets/press/OCN9-logo-preto.svg" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>SVG</a>
+              <a class="btn asset__dl" href="assets/press/OCN9-logo-preto.png" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>PNG</a>
+            </div>
+            <div class="asset__row">
+              <span class="asset__kind" data-i18n="assetOnCream">On cream</span>
+              <a class="btn asset__dl" href="assets/press/OCN9-logo-preto-fundo-creme.svg" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>SVG</a>
+              <a class="btn asset__dl" href="assets/press/OCN9-logo-preto-fundo-creme.png" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>PNG</a>
+            </div>
+          </div>
+        </article>
+    </div>
+    <h2 class="view__sub" data-i18n="slSymbol">Symbol</h2>
+    <div class="asset-grid">
+        <article class="asset">
+          <div class="asset__stage stage-blue"><img class="asset__symbol" src="assets/press/OCN9-simbolo-creme.svg" alt="" loading="lazy"></div>
+          <div class="asset__body">
+            <h3 class="asset__name" data-i18n="assetSymbolCream">Symbol — cream</h3>
+            <div class="asset__row">
+              <span class="asset__kind" data-i18n="assetClear">No background</span>
+              <a class="btn asset__dl" href="assets/press/OCN9-simbolo-creme.svg" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>SVG</a>
+              <a class="btn asset__dl" href="assets/press/OCN9-simbolo-creme.png" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>PNG</a>
+            </div>
+            <div class="asset__row">
+              <span class="asset__kind" data-i18n="assetOnPetrol">On petrol</span>
+              <a class="btn asset__dl" href="assets/press/OCN9-simbolo-creme-fundo-petroleo.svg" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>SVG</a>
+              <a class="btn asset__dl" href="assets/press/OCN9-simbolo-creme-fundo-petroleo.png" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>PNG</a>
+            </div>
+          </div>
+        </article>
+        <article class="asset">
+          <div class="asset__stage stage-cream"><img class="asset__symbol" src="assets/press/OCN9-simbolo-2cores.svg" alt="" loading="lazy"></div>
+          <div class="asset__body">
+            <h3 class="asset__name" data-i18n="assetSymbol2">Symbol — two colours</h3>
+            <div class="asset__row">
+              <span class="asset__kind" data-i18n="assetClear">No background</span>
+              <a class="btn asset__dl" href="assets/press/OCN9-simbolo-2cores.svg" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>SVG</a>
+              <a class="btn asset__dl" href="assets/press/OCN9-simbolo-2cores.png" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>PNG</a>
+            </div>
+            <div class="asset__row">
+              <span class="asset__kind" data-i18n="assetOnCream">On cream</span>
+              <a class="btn asset__dl" href="assets/press/OCN9-simbolo-2cores-fundo-creme.svg" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>SVG</a>
+              <a class="btn asset__dl" href="assets/press/OCN9-simbolo-2cores-fundo-creme.png" download><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>PNG</a>
+            </div>
+          </div>
+        </article>
+    </div>
+    <h2 class="view__sub" data-i18n="colTitle">Colours</h2>
+    <p class="view__hint" data-i18n="copyHint">Click a colour to copy its code.</p>
+    <div class="palette palette--copy">
+          <button class="swatch swatch--copy" type="button" data-copy="#F4F2EE">
+            <span class="swatch__chip" style="background:#F4F2EE"></span>
+            <span class="swatch__meta"><span class="swatch__name" data-i18n="colCream">Cream</span><span class="swatch__hex">#F4F2EE<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-copy"/></svg></span></span>
+          </button>
+          <button class="swatch swatch--copy" type="button" data-copy="#11171A">
+            <span class="swatch__chip" style="background:#11171A"></span>
+            <span class="swatch__meta"><span class="swatch__name" data-i18n="colBlack">Black</span><span class="swatch__hex">#11171A<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-copy"/></svg></span></span>
+          </button>
+          <button class="swatch swatch--copy" type="button" data-copy="#0A6366">
+            <span class="swatch__chip" style="background:#0A6366"></span>
+            <span class="swatch__meta"><span class="swatch__name" data-i18n="colBlue">Petrol blue</span><span class="swatch__hex">#0A6366<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-copy"/></svg></span></span>
+          </button>
+          <button class="swatch swatch--copy" type="button" data-copy="#B8352C">
+            <span class="swatch__chip" style="background:#B8352C"></span>
+            <span class="swatch__meta"><span class="swatch__name" data-i18n="colRed">Red</span><span class="swatch__hex">#B8352C<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-copy"/></svg></span></span>
+          </button>
+    </div>
+        <div class="scale">
+          <p class="scale__label" data-i18n="scaleBlue">Petrol scale</p>
+          <div class="scale__bar">
+            <button class="scale__step is-light" type="button" data-copy="#E8F2F2" style="background:#E8F2F2"><span class="scale__num">100</span><span class="scale__hex">#E8F2F2</span></button>
+            <button class="scale__step is-light" type="button" data-copy="#C3DCDD" style="background:#C3DCDD"><span class="scale__num">200</span><span class="scale__hex">#C3DCDD</span></button>
+            <button class="scale__step is-light" type="button" data-copy="#8CBEC0" style="background:#8CBEC0"><span class="scale__num">300</span><span class="scale__hex">#8CBEC0</span></button>
+            <button class="scale__step" type="button" data-copy="#479699" style="background:#479699"><span class="scale__num">400</span><span class="scale__hex">#479699</span></button>
+            <button class="scale__step is-brand" type="button" data-copy="#0A6366" style="background:#0A6366"><span class="scale__num">500</span><span class="scale__hex">#0A6366</span></button>
+            <button class="scale__step" type="button" data-copy="#014C4F" style="background:#014C4F"><span class="scale__num">600</span><span class="scale__hex">#014C4F</span></button>
+            <button class="scale__step" type="button" data-copy="#043B3C" style="background:#043B3C"><span class="scale__num">700</span><span class="scale__hex">#043B3C</span></button>
+            <button class="scale__step" type="button" data-copy="#042A2B" style="background:#042A2B"><span class="scale__num">800</span><span class="scale__hex">#042A2B</span></button>
+          </div>
+        </div>
+        <div class="scale">
+          <p class="scale__label" data-i18n="scaleRed">Red scale</p>
+          <div class="scale__bar">
+            <button class="scale__step is-light" type="button" data-copy="#FAEBE8" style="background:#FAEBE8"><span class="scale__num">100</span><span class="scale__hex">#FAEBE8</span></button>
+            <button class="scale__step is-light" type="button" data-copy="#F1C7C1" style="background:#F1C7C1"><span class="scale__num">200</span><span class="scale__hex">#F1C7C1</span></button>
+            <button class="scale__step is-light" type="button" data-copy="#E1998E" style="background:#E1998E"><span class="scale__num">300</span><span class="scale__hex">#E1998E</span></button>
+            <button class="scale__step" type="button" data-copy="#CC564A" style="background:#CC564A"><span class="scale__num">400</span><span class="scale__hex">#CC564A</span></button>
+            <button class="scale__step is-brand" type="button" data-copy="#B8352C" style="background:#B8352C"><span class="scale__num">500</span><span class="scale__hex">#B8352C</span></button>
+            <button class="scale__step" type="button" data-copy="#90231D" style="background:#90231D"><span class="scale__num">600</span><span class="scale__hex">#90231D</span></button>
+            <button class="scale__step" type="button" data-copy="#6F1B15" style="background:#6F1B15"><span class="scale__num">700</span><span class="scale__hex">#6F1B15</span></button>
+            <button class="scale__step" type="button" data-copy="#4C120E" style="background:#4C120E"><span class="scale__num">800</span><span class="scale__hex">#4C120E</span></button>
+          </div>
+        </div>
+  </section>
+
+  <!-- MERCHANDISING -->
+  <section class="view" aria-labelledby="h-merch" data-view="merch" hidden>
+      <header class="view__head">
+        <h1 class="view__title" id="h-merch" data-i18n="slMerch">Merchandise</h1>
+        <p class="view__note" data-i18n="merchIntro">AI renders, a quick preview of the direction, not final production art.</p>
+      </header>
+    <div class="merch-grid">
       <figure class="merch-item">
         <button class="merch-item__zoom" type="button" data-zoom>
           <img src="assets/images/merch-tee-red.jpg" width="1536" height="1024" alt="Red t-shirt with the cream logo on the chest and the cream can on the back" loading="lazy">
         </button>
-        <figcaption data-i18n="merchTeeRed">Tee — red, cream ink</figcaption>
+        <div class="merch-item__foot">
+          <figcaption data-i18n="merchTeeRed">Tee — red, cream ink</figcaption>
+          <a class="merch-item__dl" href="assets/images/merch-tee-red.jpg" download data-i18n-aria="dlImage" aria-label="Download image"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg></a>
+        </div>
       </figure>
 
       <figure class="merch-item">
         <button class="merch-item__zoom" type="button" data-zoom>
           <img src="assets/images/merch-can.jpg" width="1536" height="1024" alt="Black drinks can with the cream label of the symbol, beaded with water" loading="lazy">
         </button>
-        <figcaption data-i18n="merchCan">Can — the symbol as a label</figcaption>
+        <div class="merch-item__foot">
+          <figcaption data-i18n="merchCan">Can — the symbol as a label</figcaption>
+          <a class="merch-item__dl" href="assets/images/merch-can.jpg" download data-i18n-aria="dlImage" aria-label="Download image"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg></a>
+        </div>
       </figure>
 
       <figure class="merch-item">
         <button class="merch-item__zoom" type="button" data-zoom>
           <img src="assets/images/merch-tee-black.jpg" width="1536" height="1024" alt="Black t-shirt with the cream logo on the chest and the cream can on the back" loading="lazy">
         </button>
-        <figcaption data-i18n="merchTeeBlack">Tee — black, cream ink</figcaption>
+        <div class="merch-item__foot">
+          <figcaption data-i18n="merchTeeBlack">Tee — black, cream ink</figcaption>
+          <a class="merch-item__dl" href="assets/images/merch-tee-black.jpg" download data-i18n-aria="dlImage" aria-label="Download image"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg></a>
+        </div>
       </figure>
 
       <figure class="merch-item">
         <button class="merch-item__zoom" type="button" data-zoom>
           <img src="assets/images/merch-box.jpg" width="1536" height="1024" alt="Red metal tin with the logo on the lid, open with guitar picks" loading="lazy">
         </button>
-        <figcaption data-i18n="merchBox">Pick tin — logo</figcaption>
+        <div class="merch-item__foot">
+          <figcaption data-i18n="merchBox">Pick tin — logo</figcaption>
+          <a class="merch-item__dl" href="assets/images/merch-box.jpg" download data-i18n-aria="dlImage" aria-label="Download image"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg></a>
+        </div>
       </figure>
 
       <figure class="merch-item">
         <button class="merch-item__zoom" type="button" data-zoom>
           <img src="assets/images/merch-tee-white.jpg" width="1536" height="1024" alt="Cream t-shirt with the black logo on the chest and the two-colour can on the back" loading="lazy">
         </button>
-        <figcaption data-i18n="merchTeeWhite">Tee — cream, two inks</figcaption>
+        <div class="merch-item__foot">
+          <figcaption data-i18n="merchTeeWhite">Tee — cream, two inks</figcaption>
+          <a class="merch-item__dl" href="assets/images/merch-tee-white.jpg" download data-i18n-aria="dlImage" aria-label="Download image"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg></a>
+        </div>
       </figure>
 
       <figure class="merch-item">
         <button class="merch-item__zoom" type="button" data-zoom>
           <img src="assets/images/merch-k7.jpg" width="1536" height="1024" alt="Clear cassette with a strip of red tape hand-lettered Oil Can No. 9" loading="lazy">
         </button>
-        <figcaption data-i18n="merchK7">Cassette — hand-lettered tape</figcaption>
+        <div class="merch-item__foot">
+          <figcaption data-i18n="merchK7">Cassette — hand-lettered tape</figcaption>
+          <a class="merch-item__dl" href="assets/images/merch-k7.jpg" download data-i18n-aria="dlImage" aria-label="Download image"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg></a>
+        </div>
       </figure>
     </div>
+  </section>
+
+  <!-- OBJETIVOS INICIAIS -->
+  <section class="view" aria-labelledby="h-objetivos" data-view="objetivos" hidden>
+      <header class="view__head">
+        <h1 class="view__title" id="h-objetivos" data-i18n="navGoals">Initial goals</h1>
+      </header>
+    <div class="editorial__grid editorial__grid--plan">
+      <article class="editorial__card">
+        <h3 data-i18n="planRelease">Release in 2027</h3>
+        <p data-i18n="planReleaseText">Three four-track EPs. Finish the mix, master and visuals one EP at a time.</p>
+      </article>
+      <article class="editorial__card">
+        <h3 data-i18n="planStage">Take it to the stage</h3>
+        <p data-i18n="planStageText">Play the original set live. Bring all twelve tracks together on streaming and physical media.</p>
       </article>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="page-section" id="panel-sonora" aria-labelledby="heading-sonora" tabindex="-1">
-  <div class="section editorial">
-    <h2 class="section-label editorial__title" id="heading-sonora" data-i18n="slSon">Sonic identity</h2>
-    <article class="editorial__card sonic-card">
+  <!-- MOODBOARD -->
+  <section class="view" aria-labelledby="h-moodboard" data-view="moodboard" hidden>
+      <header class="view__head">
+        <h1 class="view__title" id="h-moodboard" data-i18n="slMood">Visual moodboard</h1>
+      </header>
+    <div class="moodboard" id="moodboard-grid"></div>
+  </section>
+
+  <!-- REFERÊNCIAS SONORAS -->
+  <section class="view" aria-labelledby="h-referencias" data-view="referencias" hidden>
+      <header class="view__head">
+        <h1 class="view__title" id="h-referencias" data-i18n="navRefs">Sonic references</h1>
+      </header>
     <p class="prose">britpop · indie · stoner</p>
-
-
     <div class="embed">
       <iframe src="https://open.spotify.com/embed/playlist/0aQBbXw3nFvfH2BluTNEgN?utm_source=generator"
               height="600" title="Playlist de referências sonoras do Oil Can No. 9"
               allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
               loading="lazy" allowfullscreen></iframe>
     </div>
-    </article>
-  </div>
-</section>
+  </section>
 
 </main>
+</div>
 
-<footer class="footer">
-  <div class="footer__inner">
-    <span class="wordmark wordmark--sm footer__wordmark">Oil Can <span class="wordmark__no9">No. 9</span></span>
-    <span class="footer__meta" data-i18n="footerMeta">project · v0.3 · 2026–2027</span>
-  </div>
-</footer>
+<p class="toast" role="status" aria-live="polite" data-toast hidden></p>
 
 <!-- ============================================================
      PLAYER
@@ -1048,6 +1217,7 @@ o que viver?</div>
 <script src="js/mix-tracks.js"></script>
 <script src="js/mixer.js"></script>
 <script src="js/app.js"></script>
+<script src="js/nav.js"></script>
 <script src="js/bento.js"></script>
 <script src="js/stage.js"></script>
 </body>

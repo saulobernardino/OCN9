@@ -7,7 +7,7 @@ build e sem dependência: abrir `index.html` no navegador já funciona.
 
 ```
 OCN9/
-├─ index.html            página única com 4 seções
+├─ index.html            página única: menu lateral + uma vista por vez
 ├─ mockup-prompts.md     prompts de geração de imagem para mockups de merch
 ├─ css/                  cascata em 5 camadas, nesta ordem
 │  ├─ tokens.css         cor, tipo, espaço, forma, motion, z-index (light + dark)
@@ -18,6 +18,7 @@ OCN9/
 ├─ js/
 │  ├─ i18n.js            dicionário PT/EN, único lugar com texto de interface
 │  ├─ app.js             tema, idioma, moodboard, modal, player
+│  ├─ nav.js             menu lateral, vistas por hash, gaveta, copiar cor
 │  ├─ bento.js           noise da foto e animação do óleo
 │  ├─ stage.js           pop-up do fundo de show: prévias e downloads
 │  ├─ mixer.js           transporte e controles das trilhas
@@ -28,7 +29,8 @@ OCN9/
 │  ├─ docs/              letras e BPM de origem (.rtf)
 │  ├─ help/              imagens dos modais de contexto
 │  ├─ images/            renders de merch (seção Merch de identidade visual)
-│  ├─ logo/              logotipo e símbolo, em SVG
+│  ├─ logo/              logotipo e símbolo, em SVG (fonte)
+│  ├─ press/             arquivos de marca para download (gerados de logo/)
 │  ├─ moodboard/         mood01…mood10.jpg
 │  └─ stage/             fundos de show para telão (1080p) e prévias leves em previa/
 └─ backups/              versões anteriores do site
@@ -49,8 +51,19 @@ OCN9/
 
 ## Navegação
 
-As quatro seções ficam na mesma página. O topo tem apenas o seletor de
-idioma e o botão de tema, em um grupo de preferências separado do conteúdo.
+Menu lateral fixo, no padrão de SaaS, com ícones **Phosphor** (regular,
+sprite no topo do `index.html`; licença em `assets/icons/`). Quatro grupos:
+Áudio, Shows, Visual e imprensa, Conceitual. Cada item abre **uma vista**
+(`<section data-view="nome">`), escolhida pelo hash (`#ensaios`, `#demos`,
+`#marca`…); sem hash abre o Início. As vistas não têm `id` igual ao hash de
+propósito: assim o navegador não rola até a âncora.
+
+Item **em breve** fica no menu como `<span class="nav__item is-soon">`, sem
+link e sem vista. Quando o conteúdo chegar: troque por `<a>` com `data-nav`
+e crie a `<section data-view>`.
+
+Abaixo de 960px o menu vira gaveta, aberta pelo botão da barra do topo.
+Idioma e tema ficam no pé do menu.
 
 ## Tema
 
@@ -103,11 +116,9 @@ Existe **um** `<audio>` na página, escondido, compartilhado pelos cards com áu
 elemento. Também deixou de baixar os MP3 no load — nada de áudio sai do
 servidor antes de alguém apertar tocar.
 
-A barra é **fixa no rodapé e só aparece quando algo toca**. Não é sidebar de
-propósito: a página tem quatro seções e só uma tem áudio, então uma coluna fixa
-cobraria largura nas outras três o tempo todo. A barra não cobra nada enquanto
-está fechada, acompanha a rolagem — dá para ouvir
-lendo o resto. Enquanto está aberta, `body.has-player` reserva a altura dela
+A barra é **fixa no rodapé e só aparece quando algo toca**. Ela começa onde
+o menu lateral termina e segue tocando ao trocar de vista — dá para ouvir
+olhando o resto. Enquanto está aberta, `body.has-player` reserva a altura dela
 no fim da página, senão a barra tapa o rodapé.
 
 **Modo contínuo nasce desligado.** Quem clica em uma faixa quer aquela faixa e

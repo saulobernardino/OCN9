@@ -1,9 +1,6 @@
 (function () {
   'use strict';
 
-  const panel = document.getElementById('panel-preprod');
-  if (!panel) return;
-
   const motion = window.matchMedia('(prefers-reduced-motion: no-preference)');
   const oil = document.querySelector('[data-oil]');
   if (!oil) return;
@@ -13,7 +10,8 @@
     drop, x: Number(drop.getAttribute('cx')), y: Number(drop.getAttribute('cy')),
     radius: Number(drop.getAttribute('r')), phase: i * 1.64
   }));
-  const canvas = panel.querySelector('.hero__noise');
+  const canvas = document.querySelector('.hero__noise');
+  if (!canvas) return;
   const ctx = canvas.getContext('2d');
   const grain = document.createElement('canvas');
   grain.width = grain.height = 128;

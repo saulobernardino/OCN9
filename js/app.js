@@ -127,7 +127,7 @@
      viewport, então o navegador adia o carregamento para sempre
      e nem load nem error disparam.
      ========================================================== */
-  var moodboard = document.getElementById('moodboard');
+  var moodboard = document.getElementById('moodboard-grid');
 
   if (moodboard) {
     var MOOD_HEIGHTS = [220, 240, 260, 230, 250, 235, 245, 225, 255, 240];
