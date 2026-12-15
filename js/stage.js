@@ -61,28 +61,25 @@
     if (!target) return;
     const t = strings();
     target.innerHTML = '';
+    /* Um card por arquivo; a borda lateral mostra a cor do fundo. */
     BGS.forEach(bg => {
-      const group = document.createElement('li');
-      group.className = 'stage__file-group';
-      const head = document.createElement('p');
-      head.className = 'stage__file-head';
-      head.textContent = t[bg.file] || '';
-      group.appendChild(head);
       MARKS.forEach(mark => {
+        const li = document.createElement('li');
         const a = document.createElement('a');
-        a.className = 'btn stage__file';
+        a.className = 'stage__file stage__file--' + bg.id;
         a.href = full(bg.id, mark.id);
         a.setAttribute('download', '');
-        a.innerHTML = '<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>';
         const name = document.createElement('span');
+        name.className = 'stage__file-name';
         name.textContent = t[mark.label] || '';
-        const size = document.createElement('span');
-        size.className = 'stage__size';
-        size.textContent = SIZES[bg.id + '-' + mark.id] + ' MB';
-        a.append(name, size);
-        group.appendChild(a);
+        const meta = document.createElement('span');
+        meta.className = 'stage__file-meta';
+        meta.textContent = (t[bg.file] || '') + ' · ' + SIZES[bg.id + '-' + mark.id] + ' MB';
+        a.append(name, meta);
+        a.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>');
+        li.appendChild(a);
+        target.appendChild(li);
       });
-      target.appendChild(group);
     });
   }
 

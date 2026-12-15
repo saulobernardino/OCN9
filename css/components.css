@@ -1550,32 +1550,60 @@
 
 .stage__files {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
-  gap: var(--sp-5);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sp-3);
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.stage__file-group {
+@media (max-width: 600px) {
+  .stage__files { grid-template-columns: minmax(0, 1fr); }
+}
+
+.stage__file {
   display: grid;
-  gap: var(--sp-2);
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: 'name icon' 'meta icon';
+  align-items: center;
+  column-gap: var(--sp-3);
+  row-gap: var(--sp-1);
+  height: 100%;
+  padding: var(--sp-4) var(--sp-4) var(--sp-4) var(--sp-5);
+  border: var(--border-width) solid var(--border-default);
+  border-left: var(--stage-card-mark) solid var(--stage-card-color, var(--border-strong));
+  border-radius: var(--radius-lg);
+  background: var(--surface-raised);
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease;
 }
 
-.stage__file-head {
-  margin: 0 0 var(--sp-1);
-  font-size: var(--fs-3xs);
-  letter-spacing: var(--ls-widest);
-  text-transform: uppercase;
-  color: var(--accent-text);
+.stage__file:hover { background: var(--surface-sunken); border-color: var(--border-strong); border-left-color: var(--stage-card-color); }
+.stage__file--vermelho { --stage-card-color: var(--brand-red); }
+.stage__file--petroleo { --stage-card-color: var(--brand-blue); }
+
+.stage__file-name {
+  grid-area: name;
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-black);
+  line-height: var(--lh-snug);
 }
 
-.stage__file { width: 100%; }
-
-.stage__size {
-  margin-left: auto;
-  opacity: 0.7;
+.stage__file-meta {
+  grid-area: meta;
+  font-size: var(--fs-xs);
+  color: var(--text-tertiary);
 }
+
+.stage__file > svg {
+  grid-area: icon;
+  width: var(--nav-icon);
+  height: var(--nav-icon);
+  color: var(--text-secondary);
+}
+
 
 @media (max-width: 600px) {
   .stage__get { margin-left: 0; }
@@ -2067,8 +2095,8 @@
 /* Escuta em Bento: foto, peça de óleo, texto e entrada do player. */
 .bento {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  grid-template-areas: 'photo photo photo intro';
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: 'photo';
   gap: var(--sp-3);
   padding-bottom: var(--sp-3);
 }
@@ -2174,27 +2202,11 @@
   color: var(--brand-ground);
 }
 
-.bento__intro {
-  grid-area: intro;
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  background: var(--surface-raised);
-  padding: var(--sp-4);
-}
-
-.bento__intro .masthead__tagline {
-  margin: 0;
+/* Início: a frase fica abaixo da foto, sem bloco próprio. */
+.home__tagline {
+  margin: var(--sp-5) 0 0;
   font-size: var(--fs-xl);
   line-height: var(--lh-snug);
-}
-
-.bento__intro .masthead__stats {
-  margin: var(--sp-3) 0 0;
-  font-size: var(--fs-xs);
-  text-transform: none;
-  letter-spacing: var(--ls-normal);
 }
 
 /* Ensaios: mesma cabeça e mesmos cards da pré-produção, antes dela. */
@@ -2209,14 +2221,10 @@
 .bento__tuning { grid-area: tuning; position: relative; }
 
 @media (max-width: 960px) {
-  .bento {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: 'photo photo' 'intro intro';
-  }
 }
 
 @media (max-width: 600px) {
-  .bento__intro .masthead__tagline { font-size: var(--fs-lg); }
+  .home__tagline { font-size: var(--fs-lg); }
   .bento__oil { min-height: var(--bento-oil-height-sm); }
   .bento__photo .hero__logo { width: 70%; }
 }
@@ -2236,7 +2244,6 @@ body::before {
 }
 
 .bento__photo,
-.bento__intro,
 .bento__oil {
   box-shadow: var(--shadow-md);
 }
@@ -2609,7 +2616,7 @@ a.nav__item:hover {
    ============================================================ */
 .asset-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
   gap: var(--sp-3);
 }
 
@@ -2654,9 +2661,6 @@ a.nav__item:hover {
   color: var(--text-tertiary);
 }
 
-@media (max-width: 760px) {
-  .asset-grid { grid-template-columns: minmax(0, 1fr); }
-}
 
 /* ---------- Cores: copiar com um clique ---------- */
 .palette--copy {

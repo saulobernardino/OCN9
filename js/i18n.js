@@ -9,7 +9,6 @@
 window.OCN9_I18N = {
   pt: {
     /* --- menu lateral e vistas --- */
-    navHome: 'Início',
     navAudio: 'Áudio',
     navRec: 'Gravações',
     navDemos: 'Demos',
@@ -33,6 +32,7 @@ window.OCN9_I18N = {
     assetOnBlack: 'Fundo preto',
     assetOnCream: 'Fundo creme',
     assetOnPetrol: 'Fundo petróleo',
+    assetOnRed: 'Fundo vermelho',
     assetLogoCream: 'Logotipo — creme',
     assetLogoInk: 'Logotipo — preto',
     assetSymbolCream: 'Símbolo — creme',
@@ -248,7 +248,6 @@ window.OCN9_I18N = {
 
   en: {
     /* --- menu lateral e vistas --- */
-    navHome: 'Overview',
     navAudio: 'Audio',
     navRec: 'Recordings',
     navDemos: 'Demos',
@@ -272,6 +271,7 @@ window.OCN9_I18N = {
     assetOnBlack: 'On black',
     assetOnCream: 'On cream',
     assetOnPetrol: 'On petrol',
+    assetOnRed: 'On red',
     assetLogoCream: 'Logo — cream',
     assetLogoInk: 'Logo — black',
     assetSymbolCream: 'Symbol — cream',

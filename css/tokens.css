@@ -195,6 +195,7 @@
   /* Vista Logotipo, símbolo e cores. */
   --asset-stage-h: 13rem;
   --scale-h: 96px;
+  --stage-card-mark: 4px;
 
   /* Altura da barra do player. Serve para reservar o espaço no fim
      da página enquanto ela está aberta — medida, não arbitrária:
