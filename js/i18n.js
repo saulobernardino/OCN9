@@ -15,7 +15,7 @@ window.OCN9_I18N = {
     navShows: 'Shows',
     navBackdrop: 'Fundo de show',
     navRider: 'Rider técnico',
-    navPress: 'Visual e imprensa',
+    navPress: 'Imprensa e visual',
     navRelease: 'Release',
     navPhotos: 'Fotos',
     navBrand: 'Logotipo, símbolo e cores',
@@ -60,7 +60,6 @@ window.OCN9_I18N = {
     planReleaseText: 'Três EPs de quatro faixas. Fechar mix, master e visual de um EP por vez.',
     planStage: 'Levar ao palco',
     planStageText: 'Tocar o repertório autoral ao vivo e reunir as doze faixas no streaming e em mídia física.',
-    footerMeta: 'projeto · v0.3 · 2026–2027',
 
     /* --- topo --- */
     tagline:
@@ -194,12 +193,12 @@ window.OCN9_I18N = {
     slMerch: 'Merchandising',
     merchIntro:
       'Renders de IA, pré-visualização rápida da direção, não é arte final de produção.',
-    merchTeeWhite: 'Camiseta — creme, duas tintas',
-    merchTeeBlack: 'Camiseta — preta, tinta creme',
-    merchTeeRed: 'Camiseta — vermelha, tinta creme',
-    merchCan: 'Lata — o símbolo como rótulo',
-    merchK7: 'Fita K7 — fita adesiva escrita à mão',
-    merchBox: 'Caixinha de palhetas — logotipo',
+    merchTeeWhite: 'Camisa off-white, duas tintas',
+    merchTeeBlack: 'Camisa preta, tinta off-white',
+    merchTeeRed: 'Camisa vermelha, tinta off white',
+    merchCan: 'Cerveja preta em parceria com cervejaria local',
+    merchK7: 'Fita K7',
+    merchBox: 'Caixinha de palhetas',
 
     slSymbol: 'Símbolo',
     symbolIntro:
@@ -255,7 +254,7 @@ window.OCN9_I18N = {
     navShows: 'Shows',
     navBackdrop: 'Stage backdrop',
     navRider: 'Technical rider',
-    navPress: 'Visual & press',
+    navPress: 'Press & visual',
     navRelease: 'Press release',
     navPhotos: 'Photos',
     navBrand: 'Logo, symbol & colours',
@@ -299,7 +298,6 @@ window.OCN9_I18N = {
     planReleaseText: 'Three four-track EPs. Finish the mix, master and visuals one EP at a time.',
     planStage: 'Take it to the stage',
     planStageText: 'Play the original set live. Bring all twelve tracks together on streaming and physical media.',
-    footerMeta: 'project · v0.3 · 2026–2027',
 
     tagline:
       '<span class="is-accent">Indie</span> nerve, <span class="is-accent">Britpop</span> swagger, <span class="is-accent">Stoner</span> rust.<br>Born in <span class="is-highlight">Brazil</span>, 2026.',
@@ -425,12 +423,12 @@ window.OCN9_I18N = {
     slMerch: 'Merchandise',
     merchIntro:
       'AI-generated concept renders, a quick preview of the direction, not final production art.',
-    merchTeeWhite: 'Tee — cream, two inks',
-    merchTeeBlack: 'Tee — black, cream ink',
-    merchTeeRed: 'Tee — red, cream ink',
-    merchCan: 'Can — the symbol as a label',
-    merchK7: 'Cassette — hand-lettered tape',
-    merchBox: 'Pick tin — logo',
+    merchTeeWhite: 'Off-white shirt, two inks',
+    merchTeeBlack: 'Black shirt, off-white ink',
+    merchTeeRed: 'Red shirt, off-white ink',
+    merchCan: 'Dark beer in partnership with a local brewery',
+    merchK7: 'Cassette tape',
+    merchBox: 'Guitar pick tin',
 
     slSymbol: 'Symbol',
     symbolIntro:
