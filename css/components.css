@@ -2209,6 +2209,21 @@
   line-height: var(--lh-snug);
 }
 
+/* Dica do menu: só aparece quando o menu vira gaveta. */
+.home__hint { display: none; }
+
+@media (max-width: 960px) {
+  .home__hint {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-2);
+    margin: var(--sp-6) 0 0;
+    font-size: var(--fs-xs);
+    color: var(--text-tertiary);
+  }
+  .home__hint svg { flex: 0 0 auto; width: var(--nav-icon); height: var(--nav-icon); }
+}
+
 /* Ensaios: mesma cabeça e mesmos cards da pré-produção, antes dela. */
 .bento__ensaios {
   grid-area: ensaios;
