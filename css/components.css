@@ -2871,3 +2871,12 @@ a.nav__item:hover {
   text-transform: uppercase;
   color: var(--text-muted);
 }
+
+/* Download principal da gravação: botão primário, não link. */
+.track__downloads a.btn--accent {
+  min-height: var(--sp-8);
+  margin-top: var(--sp-1);
+  color: var(--accent-contrast);
+}
+.track__downloads a.btn--accent:hover { color: var(--accent-contrast); }
+.track__downloads a.btn--accent svg { width: var(--sp-4); height: var(--sp-4); }
