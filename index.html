@@ -118,7 +118,7 @@
       <div class="nav__group">
         <p class="nav__label" data-i18n="navAudio">Audio</p>
         <ul class="nav__list">
-          <li><span class="nav__item is-soon" aria-disabled="true"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-microphone-stage"/></svg><span data-i18n="navRec">Recordings</span><span class="nav__soon" data-i18n="soonShort">Soon</span></span></li>
+          <li><a class="nav__item" href="#gravacoes" data-nav="gravacoes"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-microphone-stage"/></svg><span data-i18n="navRec">Recordings</span></a></li>
           <li><a class="nav__item" href="#ensaios" data-nav="ensaios"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-guitar"/></svg><span data-i18n="slEnsaios">Rehearsals</span></a></li>
           <li><a class="nav__item" href="#demos" data-nav="demos"><svg class="nav__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-waveform"/></svg><span data-i18n="navDemos">Demos</span></a></li>
         </ul>
@@ -179,6 +179,101 @@
     </div>
     <p class="masthead__tagline masthead__tagline--solo home__tagline" data-i18n="tagline"><span class="is-accent">Indie</span> nerve, <span class="is-accent">Britpop</span> swagger, <span class="is-accent">Stoner</span> rust.<br>Born in <span class="is-highlight">Brazil</span>, 2026.</p>
     <p class="home__hint"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-list"/></svg><span data-i18n="homeHint">Tap the menu at the top left to browse songs, shows and band files.</span></p>
+  </section>
+
+  <!-- GRAVAÇÕES
+       Faixas gravadas para o disco. Cada música entra em demo enquanto
+       a gravação anda (guitarra e baixo primeiro, depois bateria).
+       Faixa nova: mix em assets/audio/Nome-Rec-vN.mp3, faixas separadas
+       em assets/audio/stems/<slug>/ (MP3 192 kbps), canais do mixer em
+       js/mix-tracks.js e zip em Nome-Rec-Tracks.zip. WAV fica local
+       (Nome-Rec-WAV.zip, fora do git). -->
+  <section class="view" aria-labelledby="h-gravacoes" data-view="gravacoes" hidden>
+      <header class="view__head">
+        <h1 class="view__title" id="h-gravacoes" data-i18n="navRec">Recordings</h1>
+        <p class="view__note" data-i18n="recNote">Record tracking · demo of what has been recorded so far</p>
+        <button class="btn btn--accent view__action" type="button" data-play-all="gravacoes">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
+          <span data-i18n="playAll">Play all</span>
+          <span class="btn__count" data-play-all-count></span>
+        </button>
+      </header>
+      <p class="tuning" data-i18n="tuning"><strong>Tuning</strong> Half a step down, E&#9837; standard: D# G# C# F# A# D#</p>
+      <div class="track-grid" data-tracklist="gravacoes">
+
+        <article class="track" data-track data-src="assets/audio/High-Rec-v1.mp3" data-slug="high-rec" data-tag="recTag" data-album="navRec">
+          <div class="track__header">
+            <h3 class="track__title">High</h3>
+            <span class="track__bpm">148 BPM</span>
+          </div>
+          <p class="track__stage" data-i18n="recStageHigh">Guitar and bass recorded · drums next</p>
+          <dl class="track__specs">
+            <dt data-i18n="specFiles">Tracks</dt><dd data-i18n="specFilesHigh">Bass · Gretsch 01 · Gretsch 02</dd>
+            <dt data-i18n="specFormat">Format</dt><dd>WAV · 16-bit · 48 kHz · <span data-i18n="specStereo">stereo</span></dd>
+            <dt data-i18n="specTempo">Tempo</dt><dd data-i18n="specTempoHigh">148 BPM, fixed (tempo marker in the files)</dd>
+            <dt data-i18n="specStart">Start</dt><dd data-i18n="specStartVal">All files start at the same point: import them at bar 1, beat 1</dd>
+            <dt data-i18n="specDaw">Session</dt><dd data-i18n="specDawVal">Recorded in Logic Pro, effects printed, no normalization</dd>
+            <dt data-i18n="specChange">Note</dt><dd data-i18n="specChangeHigh">Tempo and structure changed after the rehearsal: use these files, not the rehearsal take</dd>
+          </dl>
+          <div class="track__actions">
+            <button class="btn btn--play" type="button" data-play aria-pressed="false">
+              <svg data-play-icon="play" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-play"/></svg>
+              <svg data-play-icon="pause" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" hidden><use href="#ph-pause"/></svg>
+              <span data-play-label>Play</span>
+            </button>
+            <button class="btn btn--mix" type="button" data-open-mix aria-haspopup="dialog" aria-controls="mixDialog" hidden>
+              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-sliders-horizontal"/></svg>
+              <span data-i18n="mixShort">Mix</span>
+            </button>
+            <button class="btn" type="button" data-lyrics>
+              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-text-align-left"/></svg>
+              <span data-i18n="lyr">Lyrics</span>
+            </button>
+          </div>
+          <div class="track__downloads">
+            <a href="assets/audio/High-Rec-v1.mp3" download>
+              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
+              <span data-i18n="dlMp3">Download song</span>
+            </a>
+            <a href="assets/audio/High-Rec-Tracks.zip" download>
+              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
+              <span data-i18n="dlStems">Download stems</span>
+            </a>
+          </div>
+          <div class="track__downloads track__downloads--wav">
+            <span class="track__downloads-label" data-i18n="dlWavLabel">To record (original WAV)</span>
+            <a href="assets/audio/wav/high-rec/High-Rec-Bass.wav" download>
+              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
+              <span><span data-i18n="wavBass">Bass</span> · WAV</span>
+            </a>
+            <a href="assets/audio/wav/high-rec/High-Rec-Gretsch-01.wav" download>
+              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
+              <span>Gretsch 01 · WAV</span>
+            </a>
+            <a href="assets/audio/wav/high-rec/High-Rec-Gretsch-02.wav" download>
+              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
+              <span>Gretsch 02 · WAV</span>
+            </a>
+          </div>
+          <div class="track__lyrics">
+            <div class="lyrics">you say enough to stay here
+you gotta come and find me today, you can do
+let the night become your own
+angels and demons are gone, please, be done
+you say enough for me to stay here
+you can see through the magic haze
+letting go and drifting away
+going to stop giving in to someone
+high... and let me lie down, going crazy
+higher... than anyone's ever lain
+deeper than you've ever dared
+denser than you've ever known
+further than you've ever gone
+higher than you've ever flown
+do you understand? Go deep into these clouds</div>
+          </div>
+        </article>
+      </div>
   </section>
 
   <!-- ENSAIOS

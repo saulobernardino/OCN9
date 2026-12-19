@@ -21,6 +21,11 @@ window.OCN9_MIX_TRACKS = {
     ["High-Vocal-Chorus-Left.mp3", "Vocal Chorus Left"],
     ["High-Vocal-Chorus-Right.mp3", "Vocal Chorus Right"]
   ],
+  "high-rec": [
+    ["High-Rec-Bass.mp3", "Bass"],
+    ["High-Rec-Gretsch-01.mp3", "Gretsch 01"],
+    ["High-Rec-Gretsch-02.mp3", "Gretsch 02"]
+  ],
   gas: [
     ["Manchester_1.mp3", "Manchester"],
     ["Thunderbird_1.mp3", "Thunderbird"],

@@ -2823,3 +2823,52 @@ a.nav__item:hover {
 
 .merch-item__dl:hover { color: var(--accent-text); background: var(--accent-surface); }
 .merch-item__dl svg { width: var(--sp-4); height: var(--sp-4); }
+
+/* Gravações: ficha técnica da sessão no card, para quem vai gravar
+   por cima abrir o projeto com as mesmas características. */
+.track__stage {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  color: var(--accent-text);
+}
+
+.track__specs {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--sp-1) var(--sp-3);
+  margin: 0;
+  padding: var(--sp-3) 0;
+  border-top: var(--border-width) solid var(--border-default);
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.track__specs dt {
+  font-size: var(--fs-2xs);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding-top: 2px;
+}
+
+.track__specs dd { margin: 0; }
+
+/* Card com ficha ocupa duas colunas; em tela estreita a grade já é 1–2. */
+.track:has(.track__specs) { grid-column: span 2; }
+@media (max-width: 640px) {
+  .track:has(.track__specs) { grid-column: auto; }
+  .track__specs { grid-template-columns: 1fr; gap: 0; }
+  .track__specs dd { margin-bottom: var(--sp-2); }
+}
+
+.track__downloads--wav { border-top: 0; padding-top: 0; }
+.track__downloads-label {
+  flex-basis: 100%;
+  font-size: var(--fs-2xs);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
