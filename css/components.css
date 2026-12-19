@@ -2864,7 +2864,6 @@ a.nav__item:hover {
   .track__specs dd { margin-bottom: var(--sp-2); }
 }
 
-.track__downloads--wav { border-top: 0; padding-top: 0; }
 .track__downloads-label {
   flex-basis: 100%;
   font-size: var(--fs-2xs);

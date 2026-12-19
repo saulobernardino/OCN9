@@ -184,10 +184,10 @@
   <!-- GRAVAÇÕES
        Faixas gravadas para o disco. Cada música entra em demo enquanto
        a gravação anda (guitarra e baixo primeiro, depois bateria).
-       Faixa nova: mix em assets/audio/Nome-Rec-vN.mp3, faixas separadas
-       em assets/audio/stems/<slug>/ (MP3 192 kbps), canais do mixer em
-       js/mix-tracks.js e zip em Nome-Rec-Tracks.zip. WAV fica local
-       (Nome-Rec-WAV.zip, fora do git). -->
+       Faixa nova: mix em assets/audio/Nome-Rec-vN.mp3 e faixas em
+       assets/audio/stems/<slug>/ (MP3 192 kbps, só para ouvir: aqui não
+       há download de MP3), canais do mixer em js/mix-tracks.js. Para
+       baixar, só os WAV originais em assets/audio/wav/<slug>/. -->
   <section class="view" aria-labelledby="h-gravacoes" data-view="gravacoes" hidden>
       <header class="view__head">
         <h1 class="view__title" id="h-gravacoes" data-i18n="navRec">Recordings</h1>
@@ -231,16 +231,6 @@
             </button>
           </div>
           <div class="track__downloads">
-            <a href="assets/audio/High-Rec-v1.mp3" download>
-              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
-              <span data-i18n="dlMp3">Download song</span>
-            </a>
-            <a href="assets/audio/High-Rec-Tracks.zip" download>
-              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
-              <span data-i18n="dlStems">Download stems</span>
-            </a>
-          </div>
-          <div class="track__downloads track__downloads--wav">
             <span class="track__downloads-label" data-i18n="dlWavLabel">To record (original WAV)</span>
             <a href="assets/audio/wav/high-rec/High-Rec-Bass.wav" download>
               <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
