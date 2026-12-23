@@ -87,6 +87,13 @@ window.OCN9_I18N = {
     specDawVal: 'Gravado no Logic Pro, efeitos impressos, sem normalizar',
     specChange: 'Atenção',
     specChangeHigh: 'Andamento e estrutura mudaram depois do ensaio: use estes arquivos, não o take do ensaio',
+    recStageSlide: 'Cinco guitarras, baixo, bateria, voz e synth',
+    specFilesSlide: 'Parte 1: Guitar Lead 01, Lead 02, Tema, Solo e EFX · Parte 2: Baixo, Bateria, Voz e Synth',
+    specFormatSlide: 'WAV · 16-bit · 48 kHz · estéreo (baixo em mono; synth em MP3)',
+    specTempoSlide: '130 BPM (marcador de tempo nos arquivos WAV)',
+    specChangeSlide: 'O ensaio e a demo estão a 132 BPM: use estes arquivos como referência',
+    dlWavPart1: 'WAV parte 1 (zip)',
+    dlWavPart2: 'WAV parte 2 (zip)',
 
     /* --- pré-produção --- */
     slPre: 'Pré-produção',
@@ -339,6 +346,13 @@ window.OCN9_I18N = {
     specDawVal: 'Recorded in Logic Pro, effects printed, no normalization',
     specChange: 'Heads up',
     specChangeHigh: 'Tempo and structure changed after the rehearsal: use these files, not the rehearsal take',
+    recStageSlide: 'Five guitars, bass, drums, vocal and synth',
+    specFilesSlide: 'Part 1: Guitar Lead 01, Lead 02, Tema, Solo and EFX · Part 2: Bass, Drums, Vocal and Synth',
+    specFormatSlide: 'WAV · 16-bit · 48 kHz · stereo (bass in mono; synth in MP3)',
+    specTempoSlide: '130 BPM (tempo marker in the WAV files)',
+    specChangeSlide: 'The rehearsal and the demo are at 132 BPM: use these files as the reference',
+    dlWavPart1: 'WAV part 1 (zip)',
+    dlWavPart2: 'WAV part 2 (zip)',
 
     slPre: 'Pre-production',
     preprodNote: '12 tracks · EP split decided after the session',

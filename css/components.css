@@ -2882,3 +2882,8 @@ a.nav__item:hover {
 .track__actions:has(.track__wav) { flex-wrap: nowrap; }
 .track__actions:has(.track__wav) .btn:not(.track__wav) { flex-shrink: 0; }
 .track__actions .track__wav { flex: 0 1 auto; min-width: 0; text-align: left; line-height: 1.2; }
+
+/* Zip dividido em partes (limite de 100 MB do GitHub): os botões dividem a linha de baixo. */
+.track__actions:has(.track__parts) { flex-wrap: wrap; }
+.track__parts { display: flex; flex: 1 0 100%; gap: var(--sp-2); }
+.track__parts .track__wav { flex: 1 1 0; margin-left: 0; }

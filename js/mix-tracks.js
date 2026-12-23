@@ -26,6 +26,17 @@ window.OCN9_MIX_TRACKS = {
     ["High-Rec-Gretsch-01.mp3", "Gretsch 01"],
     ["High-Rec-Gretsch-02.mp3", "Gretsch 02"]
   ],
+  "slide-rec": [
+    ["Slide-Rec-Drums.mp3", "Drums"],
+    ["Slide-Rec-Bass.mp3", "Bass"],
+    ["Slide-Rec-Guitar-Lead-01.mp3", "Guitar Lead 01"],
+    ["Slide-Rec-Guitar-Lead-02.mp3", "Guitar Lead 02"],
+    ["Slide-Rec-Guitar-Tema.mp3", "Guitar Tema"],
+    ["Slide-Rec-Guitar-Solo.mp3", "Guitar Solo"],
+    ["Slide-Rec-Guitar-EFX.mp3", "Guitar EFX"],
+    ["Slide-Rec-Synth.mp3", "Synth"],
+    ["Slide-Rec-Vocal.mp3", "Vocal"]
+  ],
   gas: [
     ["Manchester_1.mp3", "Manchester"],
     ["Thunderbird_1.mp3", "Thunderbird"],

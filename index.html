@@ -188,7 +188,8 @@
        assets/audio/stems/<slug>/ (MP3 192 kbps, só para ouvir: aqui não
        há download de MP3), canais do mixer em js/mix-tracks.js. Para
        baixar, só um zip com os WAV originais em
-       assets/audio/wav/Nome-Rec-Tracks.zip (sem WAV avulso, para poupar espaço). -->
+       assets/audio/wav/Nome-Rec-Tracks.zip (sem WAV avulso, para poupar espaço).
+       Zip acima de 100 MB (limite do GitHub): dividir em -1.zip, -2.zip. -->
   <section class="view" aria-labelledby="h-gravacoes" data-view="gravacoes" hidden>
       <header class="view__head">
         <h1 class="view__title" id="h-gravacoes" data-i18n="navRec">Recordings</h1>
@@ -251,6 +252,83 @@ denser than you've ever known
 further than you've ever gone
 higher than you've ever flown
 do you understand? Go deep into these clouds</div>
+          </div>
+        </article>
+
+        <article class="track" data-track data-src="assets/audio/Slide-Rec-v1.mp3" data-slug="slide-rec" data-tag="recTag" data-album="navRec">
+          <div class="track__header">
+            <h3 class="track__title">Slide</h3>
+            <span class="track__bpm">130 BPM</span>
+          </div>
+          <p class="track__stage" data-i18n="recStageSlide">Five guitars, bass, drums, vocal and synth</p>
+          <dl class="track__specs">
+            <dt data-i18n="specFiles">Tracks</dt><dd data-i18n="specFilesSlide">Part 1: Guitar Lead 01, Lead 02, Tema, Solo and EFX · Part 2: Bass, Drums, Vocal and Synth</dd>
+            <dt data-i18n="specFormat">Format</dt><dd data-i18n="specFormatSlide">WAV · 16-bit · 48 kHz · stereo (bass in mono; synth in MP3)</dd>
+            <dt data-i18n="specTempo">Tempo</dt><dd data-i18n="specTempoSlide">130 BPM (tempo marker in the WAV files)</dd>
+            <dt data-i18n="specStart">Start</dt><dd data-i18n="specStartVal">All files start at the same point: import them at bar 1, beat 1</dd>
+            <dt data-i18n="specChange">Note</dt><dd data-i18n="specChangeSlide">The rehearsal and the demo are at 132 BPM: use these files as the reference</dd>
+          </dl>
+          <div class="track__actions">
+            <button class="btn btn--play" type="button" data-play aria-pressed="false">
+              <svg data-play-icon="play" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-play"/></svg>
+              <svg data-play-icon="pause" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" hidden><use href="#ph-pause"/></svg>
+              <span data-play-label>Play</span>
+            </button>
+            <button class="btn btn--mix" type="button" data-open-mix aria-haspopup="dialog" aria-controls="mixDialog" hidden>
+              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-sliders-horizontal"/></svg>
+              <span data-i18n="mixShort">Mix</span>
+            </button>
+            <button class="btn" type="button" data-lyrics>
+              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-text-align-left"/></svg>
+              <span data-i18n="lyr">Lyrics</span>
+            </button>
+            <div class="track__parts">
+              <a class="btn btn--accent track__wav" href="assets/audio/wav/Slide-Rec-Tracks-1.zip" download>
+                <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
+                <span data-i18n="dlWavPart1">WAV part 1 (zip)</span>
+              </a>
+              <a class="btn btn--accent track__wav" href="assets/audio/wav/Slide-Rec-Tracks-2.zip" download>
+                <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><use href="#ph-download-simple"/></svg>
+                <span data-i18n="dlWavPart2">WAV part 2 (zip)</span>
+              </a>
+            </div>
+          </div>
+          <div class="track__lyrics">
+            <div class="lyrics">life is ice, too thin to walk
+every step is a beat, it can crack
+why not… choose to slide?
+I see something in your smile
+
+why?
+
+life is ice, too cold to cross
+every choice is a beat, we can freeze
+why don’t… you choose to slide?
+I see in your smile something like a goodbye
+
+come, come over... slide
+come, come over... slide again
+come, come over... slide and leave me behind, someday
+
+
+life is ice, too thin to walk
+every step is a beat, it can crack
+why not… choose to slide?
+I see something in your smile
+
+why? why? why… [Bridge]
+
+life is ice, too cold to cross
+every choice is a beat, we can freeze
+why don’t… you choose to slide?
+I see in your smile something like a goodbye
+
+come, come over... slide
+come, come over... slide again
+
+come, come over... slide
+come, come over... slide again
+come, come over... slide and leave me behind, someday</div>
           </div>
         </article>
       </div>
